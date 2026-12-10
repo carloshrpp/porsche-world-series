@@ -1,0 +1,116 @@
+{
+  "season": 2027,
+  "revision": 2,
+  "results": {},
+  "gallery": [],
+  "calendar": [
+    [
+      "Bahrein",
+      "Bahrain International Circuit",
+      "BH",
+      "21/02",
+      "21:00",
+      "Asia/Bahrain",
+      ""
+    ],
+    [
+      "Bathurst",
+      "Mount Panorama Circuit",
+      "AU",
+      "14/03",
+      "14:00",
+      "Australia/Sydney",
+      ""
+    ],
+    [
+      "Algarve",
+      "Autódromo Internacional do Algarve",
+      "PT",
+      "11/04",
+      "14:00",
+      "Europe/Lisbon",
+      ""
+    ],
+    [
+      "Spa-Francorchamps",
+      "Circuit de Spa-Francorchamps",
+      "BE",
+      "02/05",
+      "14:00",
+      "Europe/Brussels",
+      ""
+    ],
+    [
+      "Hockenheim",
+      "Hockenheimring",
+      "DE",
+      "23/05",
+      "14:00",
+      "Europe/Berlin",
+      ""
+    ],
+    [
+      "Red Bull Ring",
+      "Red Bull Ring",
+      "AT",
+      "20/06",
+      "14:00",
+      "Europe/Vienna",
+      ""
+    ],
+    [
+      "Monza",
+      "Autodromo Nazionale Monza",
+      "IT",
+      "08/08",
+      "14:00",
+      "Europe/Rome",
+      ""
+    ],
+    [
+      "Montreal",
+      "Circuit Gilles-Villeneuve",
+      "CA",
+      "29/08",
+      "14:00",
+      "America/Toronto",
+      ""
+    ],
+    [
+      "Daytona",
+      "Daytona International Speedway",
+      "US",
+      "19/09",
+      "14:00",
+      "America/New_York",
+      ""
+    ],
+    [
+      "Sebring",
+      "Sebring International Raceway",
+      "US",
+      "10/10",
+      "14:00",
+      "America/New_York",
+      ""
+    ],
+    [
+      "Interlagos",
+      "Autódromo José Carlos Pace",
+      "BR",
+      "31/10",
+      "14:00",
+      "America/Sao_Paulo",
+      ""
+    ],
+    [
+      "Lusail",
+      "Lusail International Circuit",
+      "QA",
+      "21/11",
+      "21:00",
+      "Asia/Qatar",
+      ""
+    ]
+  ]
+}

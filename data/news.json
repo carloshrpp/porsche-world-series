@@ -1,0 +1,123 @@
+{
+  "articles": [
+    {
+      "id": "formato",
+      "date": "2026-12-29",
+      "category": "FIA",
+      "title": "Entenda o formato esportivo da Porsche World Series 2027",
+      "subtitle": "Quatro sessões por etapa e corridas de quarenta minutos definem a estrutura do campeonato.",
+      "image": "assets/news/formato.webp",
+      "kind": "photo",
+      "body": [
+        "A Porsche World Series apresenta o formato esportivo que será utilizado na temporada inaugural. Cada etapa será composta por quatro sessões, distribuídas ao longo de um fim de semana de competição, com dois treinos livres, classificação e corrida.",
+        "Os treinos livres terão trinta minutos cada. A primeira sessão permitirá aos participantes estabelecer referências iniciais, enquanto a segunda oferecerá uma oportunidade para revisar a preparação e trabalhar nas características específicas do circuito.",
+        "A classificação terá quinze minutos. Com vinte carros compartilhando a pista, encontrar espaço para uma volta limpa e administrar o tempo disponível serão fatores importantes. A sessão estabelecerá a ordem de largada da prova.",
+        "A corrida terá quarenta minutos, um formato que exige intensidade desde as primeiras voltas, mas também recompensa a capacidade de manter um ritmo consistente. O desempenho em uma única volta não será suficiente para garantir um bom resultado no domingo.",
+        "O campeonato terá disputas de pilotos e equipes. Os resultados de cada sessão e as classificações serão disponibilizados no portal oficial conforme a temporada avançar, permitindo acompanhar a evolução dos participantes ao longo das doze etapas.",
+        "As corridas acontecerão aos domingos, normalmente às 14h no horário local. Bahrein e Lusail serão as exceções, com largadas às 21h. Os demais detalhes regulamentares deverão ser consultados na documentação esportiva da série. Nenhum resultado oficial foi registrado até o momento."
+      ]
+    },
+    {
+      "id": "rs1",
+      "date": "2026-12-23",
+      "category": "Mercado",
+      "title": "Do simulador às pistas: RS1 anuncia Carlos Prestes para 2027",
+      "subtitle": "Brasileiro de 21 anos estreia no campeonato com o número 9, ao lado de Rubens Barrichello.",
+      "image": "assets/news/rs1.webp",
+      "kind": "photo",
+      "body": [
+        "A Rennsport One confirmou Carlos Prestes como um de seus pilotos para a temporada inaugural da Porsche World Series. O brasileiro de 21 anos assumirá o Porsche número 9 e dividirá a garagem com Rubens Barrichello, inscrito com o número 11.",
+        "A contratação representa um passo importante na trajetória fictícia de Prestes, que iniciou seu contato com o automobilismo em 2019 e passou a desenvolver experiência no sim racing a partir de 2023. A estreia na PWS será seu primeiro desafio profissional em um campeonato internacional desse formato.",
+        "Radicado na Flórida, o piloto chega à estrutura norte-americana com a missão de transformar sua preparação em resultados consistentes. Seu programa conta também com o apoio comercial da Hous Cars, marca presente na identidade visual de seu carro.",
+        "A presença de Barrichello oferece uma referência especialmente relevante para o estreante. A experiência do companheiro poderá contribuir para a leitura das condições de pista e para a compreensão do trabalho técnico exigido durante um fim de semana de competição.",
+        "Para Prestes, o objetivo inicial será construir uma base sólida: completar sessões, reduzir erros e estabelecer referências de desempenho. A evolução ao longo das etapas terá importância particular em um grid repleto de pilotos com experiência em categorias Porsche.",
+        "A estreia acontecerá em 21 de fevereiro no Bahrein. Antes disso, o brasileiro terá um período de preparação e integração com a equipe. A contratação marca o início de uma trajetória que será acompanhada pela cobertura editorial da PWS durante toda a temporada."
+      ]
+    },
+    {
+      "id": "penske",
+      "date": "2026-12-20",
+      "category": "Equipes",
+      "title": "Alonso e Vettel unem forças em parceria histórica na Penske",
+      "subtitle": "Seis títulos mundiais de Fórmula 1 estarão representados na mesma garagem em 2027.",
+      "image": "assets/news/penske.webp",
+      "kind": "photo",
+      "body": [
+        "A Porsche Penske Motorsport confirmou Fernando Alonso e Sebastian Vettel como seus representantes na temporada inaugural da Porsche World Series. O anúncio reúne dois nomes que marcaram uma era da Fórmula 1 e que agora, no universo da PWS, compartilharão o mesmo projeto esportivo.",
+        "Alonso competirá com o número 14. O bicampeão mundial traz uma trajetória que inclui experiência em provas de endurance, além de sua longa carreira em monopostos. Sua versatilidade será um dos elementos mais observados na adaptação ao Porsche 911 GT3 Cup.",
+        "Vettel assumirá o carro número 5. O tetracampeão mundial chega ao campeonato com uma reputação construída sobre velocidade, consistência e dedicação ao trabalho técnico. A nova parceria oferecerá uma oportunidade de comparar suas referências às do companheiro de equipe.",
+        "A relação entre os dois será um dos pontos de interesse da temporada. Antigos rivais passam a compartilhar informações de preparação e objetivos coletivos, sem deixar de disputar posições e pontos individualmente quando estiverem na pista.",
+        "A Penske terá adversários com ampla experiência em carros Cup. A quantidade de títulos conquistados em outras categorias não garante vantagem imediata diante de especialistas no equipamento, especialmente em sessões curtas de classificação.",
+        "A primeira avaliação acontecerá no Bahrein. Até lá, a expectativa é acompanhar a adaptação dos dois pilotos ao formato da competição e observar como a equipe administra uma dupla com tamanha experiência. A parceria faz parte da narrativa fictícia do campeonato virtual."
+      ]
+    },
+    {
+      "id": "calendario",
+      "date": "2026-12-15",
+      "category": "Temporada",
+      "title": "Do Bahrein a Lusail: PWS revela calendário de 12 etapas",
+      "subtitle": "Cinco continentes, onze países e uma pausa de verão marcam a temporada inaugural.",
+      "image": "assets/news/calendario.webp",
+      "kind": "photo",
+      "body": [
+        "A Porsche World Series revelou o calendário de 2027, com doze etapas distribuídas por onze países. A temporada começará em 21 de fevereiro no Bahrein, com corrida noturna às 21h locais, e será encerrada em 21 de novembro em Lusail, também sob iluminação artificial.",
+        "A segunda etapa levará o campeonato à Austrália em 14 de março, no Mount Panorama, em Bathurst. O traçado de montanha oferecerá um contraste imediato com a abertura no deserto, exigindo precisão e confiança em suas mudanças de elevação.",
+        "O trecho europeu começará no Algarve em 11 de abril, seguido por Spa-Francorchamps em 2 de maio e Hockenheim em 23 de maio. O Red Bull Ring receberá a sexta etapa em 20 de junho, antes de uma pausa de sete semanas entre corridas.",
+        "A competição retornará em Monza no dia 8 de agosto. O circuito italiano abre a segunda metade do campeonato, que seguirá para Montreal em 29 de agosto e para Daytona em 19 de setembro.",
+        "Sebring receberá a décima etapa em 10 de outubro. Em seguida, Interlagos será palco da penúltima corrida em 31 de outubro, oferecendo ao público brasileiro uma oportunidade de acompanhar uma fase potencialmente decisiva da temporada.",
+        "A decisão em Lusail encerra uma campanha de nove meses de corridas. Todas as provas acontecerão aos domingos; as etapas diurnas terão largada às 14h locais. O calendário completo e os horários de cada circuito podem ser consultados na seção oficial da PWS."
+      ]
+    },
+    {
+      "id": "equipes",
+      "date": "2026-12-10",
+      "category": "Equipes",
+      "title": "Dez equipes, um objetivo: conheça os protagonistas da PWS 2027",
+      "subtitle": "Organizações de diferentes tradições esportivas disputam o primeiro título de equipes.",
+      "image": "assets/news/equipes.webp",
+      "kind": "photo",
+      "body": [
+        "A Porsche World Series confirmou a composição de seu grid inaugural, com dez equipes e dois carros por organização. A lista combina estruturas conhecidas no automobilismo internacional com projetos habituados às competições de GT.",
+        "Porsche Penske Motorsport e Manthey Racing figuram entre os nomes de maior tradição associados à marca. A primeira reúne experiência de programas internacionais, enquanto a segunda traz uma forte identificação com as competições de carros esportivos.",
+        "AO Racing, Absolute Racing e Origine Motorsport acrescentam diferentes referências à disputa. A experiência em programas de GT e a capacidade de adaptação aos circuitos internacionais serão importantes para transformar a preparação em resultados.",
+        "Falken Motorsports, Schumacher CLRT e Dinamic GT completam outra parcela competitiva do grid. A disputa entre essas estruturas promete ser especialmente interessante quando os pilotos encontrarem condições de pista que favoreçam suas respectivas características.",
+        "Wright Motorsports e RS1 — Rennsport One representam outras duas forças do campeonato. Para ambas, a regularidade dos dois carros será essencial em um calendário que exige adaptação a pistas muito distintas.",
+        "Com vinte inscrições confirmadas, a primeira temporada começa sem uma hierarquia estabelecida pela própria PWS. A apresentação das pinturas oficiais marca o início da preparação, mas apenas os resultados das primeiras etapas permitirão avaliar a relação de forças entre as equipes."
+      ]
+    },
+    {
+      "id": "carro",
+      "date": "2026-12-05",
+      "category": "Análises",
+      "title": "Porsche 911 GT3 Cup: a máquina que definirá a PWS",
+      "subtitle": "O modelo da geração 992 será a base técnica comum aos vinte competidores.",
+      "image": "assets/news/carro.webp",
+      "kind": "photo",
+      "body": [
+        "O Porsche 911 GT3 Cup (992) será o protagonista técnico da primeira temporada da Porsche World Series. A escolha de um modelo único estabelece uma base comum para os participantes e aproxima a competição da tradição das categorias monomarca.",
+        "Com motor traseiro, carroceria preparada para competição e uma configuração voltada ao uso em circuito, o carro exige atenção especial às transferências de peso. A maneira como o piloto libera o freio e volta ao acelerador influencia diretamente o comportamento nas curvas.",
+        "Nas pistas mais rápidas, estabilidade e precisão serão fundamentais. Em traçados com curvas lentas, a capacidade de encontrar tração na saída poderá representar uma diferença importante ao longo de uma volta.",
+        "A familiaridade com o modelo não será distribuída igualmente pelo grid. Pilotos com experiência em Carrera Cup e Supercup chegam com uma referência técnica importante, enquanto competidores de outras categorias precisarão adaptar seus hábitos de pilotagem.",
+        "Os dois treinos livres de cada etapa terão papel decisivo nesse processo. Equipes poderão trabalhar na preparação do carro, comparar referências e buscar um equilíbrio que funcione tanto em classificação quanto durante quarenta minutos de prova.",
+        "A identidade visual também será um elemento marcante: cada equipe terá suas próprias cores e patrocinadores, mantendo o modelo comum a todo o campeonato. Na pista, a personalidade de cada projeto será demonstrada principalmente pelos resultados."
+      ]
+    },
+    {
+      "id": "temporada",
+      "date": "2026-12-01",
+      "category": "Temporada",
+      "title": "Uma nova era: nasce a Porsche World Series",
+      "subtitle": "Dez equipes, vinte pilotos e um campeonato que coloca a disputa ao volante no centro do espetáculo.",
+      "image": "assets/news/temporada.webp",
+      "kind": "photo",
+      "body": [
+        "A Porsche World Series (PWS) apresenta o projeto de sua temporada inaugural, marcada para 2027. A nova competição virtual independente reunirá vinte pilotos em dez equipes, todos ao volante do Porsche 911 GT3 Cup da geração 992, em uma campanha que atravessará cinco continentes.",
+        "A proposta é reunir diferentes escolas de pilotagem sob um mesmo regulamento. Especialistas em provas monomarca dividirão espaço com nomes de trajetória internacional, criando um contraste entre a experiência em carros de turismo e a capacidade de adaptação de pilotos vindos de outras categorias.",
+        "O formato de quarenta minutos de corrida foi escolhido para valorizar a intensidade da disputa. Uma boa classificação será importante, mas a capacidade de administrar pneus, defender posições e aproveitar oportunidades também poderá determinar o resultado de cada domingo.",
+        "A temporada terá início sob os refletores do Bahrain International Circuit, em fevereiro, e terminará em Lusail, em novembro. Entre essas duas etapas noturnas, o campeonato visitará circuitos com características bastante distintas, oferecendo desafios técnicos e estratégicos ao grid.",
+        "Além da disputa individual, as equipes terão a responsabilidade de construir resultados consistentes com seus dois carros. A regularidade ao longo das doze etapas poderá pesar tanto quanto a velocidade demonstrada em uma única corrida.",
+        "O projeto também terá cobertura editorial própria, com resultados, classificação, entrevistas e perfis dos participantes. A primeira bandeirada ainda está distante, mas a preparação para a estreia já começa a definir as expectativas de uma temporada sem campeões anteriores."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+As fotos editoriais futuras devem ser salvas em pilotos/ ou equipes/, com os nomes indicados em pws-perfis-2027-data.js (campo photo). As fotos de cards já estão nas pastas superiores.
