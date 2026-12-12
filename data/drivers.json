@@ -1,0 +1,267 @@
+{
+  "season": 2027,
+  "roster": [
+    {
+      "name": "Fernando Alonso",
+      "team": "Porsche Penske Motorsport",
+      "no": "14",
+      "nationality": "ESP"
+    },
+    {
+      "name": "Sebastian Vettel",
+      "team": "Porsche Penske Motorsport",
+      "no": "5",
+      "nationality": "DEU"
+    },
+    {
+      "name": "Larry ten Voorde",
+      "team": "Manthey Racing",
+      "no": "25",
+      "nationality": "NLD"
+    },
+    {
+      "name": "Robert de Haan",
+      "team": "Manthey Racing",
+      "no": "2",
+      "nationality": "NLD"
+    },
+    {
+      "name": "Laurin Heinrich",
+      "team": "AO Racing",
+      "no": "77",
+      "nationality": "DEU"
+    },
+    {
+      "name": "Harry King",
+      "team": "AO Racing",
+      "no": "19",
+      "nationality": "GBR"
+    },
+    {
+      "name": "Alessandro Ghiretti",
+      "team": "Absolute Racing",
+      "no": "12",
+      "nationality": "FRA"
+    },
+    {
+      "name": "Gianmarco Quaresmini",
+      "team": "Absolute Racing",
+      "no": "32",
+      "nationality": "ITA"
+    },
+    {
+      "name": "Bastian Buus",
+      "team": "Origine Motorsport",
+      "no": "33",
+      "nationality": "DNK"
+    },
+    {
+      "name": "Ye Yifei",
+      "team": "Origine Motorsport",
+      "no": "38",
+      "nationality": "CHN"
+    },
+    {
+      "name": "Sven Müller",
+      "team": "Falken Motorsports",
+      "no": "54",
+      "nationality": "DEU"
+    },
+    {
+      "name": "Klaus Bachler",
+      "team": "Falken Motorsports",
+      "no": "44",
+      "nationality": "AUT"
+    },
+    {
+      "name": "Dorian Boccolacci",
+      "team": "Schumacher CLRT",
+      "no": "98",
+      "nationality": "FRA"
+    },
+    {
+      "name": "Marvin Klein",
+      "team": "Schumacher CLRT",
+      "no": "74",
+      "nationality": "FRA"
+    },
+    {
+      "name": "Simone Iaquinta",
+      "team": "Dinamic GT",
+      "no": "88",
+      "nationality": "ITA"
+    },
+    {
+      "name": "Marco Giltrap",
+      "team": "Dinamic GT",
+      "no": "66",
+      "nationality": "NZL"
+    },
+    {
+      "name": "Adam Adelson",
+      "team": "Wright Motorsports",
+      "no": "20",
+      "nationality": "USA"
+    },
+    {
+      "name": "Tom Sargent",
+      "team": "Wright Motorsports",
+      "no": "16",
+      "nationality": "AUS"
+    },
+    {
+      "name": "Carlos Prestes",
+      "team": "RS1 (Rennsport One)",
+      "no": "9",
+      "nationality": "BRA"
+    },
+    {
+      "name": "Rubens Barrichello",
+      "team": "RS1 (Rennsport One)",
+      "no": "11",
+      "nationality": "BRA"
+    }
+  ],
+  "biographies": {
+    "Fernando Alonso": {
+      "birth": "29/07/1981",
+      "place": "Oviedo, Espanha",
+      "text": "Alonso começou a competir no kart ainda criança e conquistou o título mundial de kart na categoria júnior em 1996. Passou pela Fórmula Nissan e pela Fórmula 3000 antes de estrear na Fórmula 1 com a Minardi em 2001.\nA transferência para a Renault abriu caminho para a primeira vitória, na Hungria em 2003, e para os títulos mundiais de 2005 e 2006. Sua carreira incluiu McLaren, Ferrari e o retorno à Renault, além de uma segunda passagem pela McLaren.\nFora dos monopostos, ampliou seu currículo com a Toyota no endurance: venceu as 24 Horas de Le Mans em 2018 e 2019 e conquistou o mundial de resistência de 2018–19. Também venceu as 24 Horas de Daytona em 2019. Voltou à F1 em 2021 pela Alpine e passou à Aston Martin em 2023.\n\nNa temporada inaugural da Porsche World Series, Fernando Alonso integra a Porsche Penske Motorsport com o número 14, ao lado de Sebastian Vettel. A adaptação à Cup será um novo desafio para um piloto acostumado a combinar velocidade, estratégia e experiência em carros de conceitos muito diferentes.",
+      "source": "https://www.formula1.com/en/drivers/fernando-alonso",
+      "photo": "assets/pws-2027/biografias/alonso.webp"
+    },
+    "Sebastian Vettel": {
+      "birth": "03/07/1987",
+      "place": "Heppenheim, Alemanha",
+      "text": "Após se destacar no kart e na Fórmula BMW, Vettel chegou à Fórmula 1 como piloto de testes e estreou pela BMW Sauber em 2007. Em 2008, venceu o GP da Itália pela Toro Rosso, um marco para uma equipe que até então não tinha vitórias.\nA partir de 2009, integrou a Red Bull Racing. Entre 2010 e 2013, conquistou quatro títulos mundiais consecutivos, tornando-se o mais jovem campeão da história da F1 em 2010. A temporada de 2013 incluiu uma sequência de nove vitórias.\nEm 2015, iniciou um novo ciclo na Ferrari, onde voltou a disputar campeonatos e acumulou vitórias. Correu pela Aston Martin em 2021 e 2022, encerrando a carreira na Fórmula 1 ao término daquela temporada.\n\nNa temporada inaugural da Porsche World Series, Sebastian Vettel integra a Porsche Penske Motorsport com o número 5, ao lado de Fernando Alonso. No universo da PWS, seu retorno às competições acontece ao lado de um antigo rival, em um carro muito diferente dos monopostos que definiram sua carreira.",
+      "source": "https://www.formula1.com/en/drivers/hall-of-fame/sebastian-vettel",
+      "photo": "assets/pws-2027/biografias/vettel.webp"
+    },
+    "Larry ten Voorde": {
+      "birth": "02/10/1996",
+      "place": "Enschede, Países Baixos",
+      "text": "O neerlandês iniciou sua formação no kart e passou pelos monopostos antes de encontrar nas categorias Porsche um caminho para o automobilismo profissional. Depois de superar dificuldades financeiras no começo da carreira, tornou-se uma presença regular nas provas de carros de turismo esportivos.\nNa Porsche Carrera Cup Deutschland, conquistou os títulos de 2020, 2021 e 2023. Na Porsche Mobil 1 Supercup, venceu os campeonatos de 2020, 2021 e 2024, acumulando experiência em circuitos que recebem também a Fórmula 1.\nAlém de competir, trabalhou no desenvolvimento de jovens pilotos e na instrução de pilotagem, uma atividade que complementa sua experiência nas categorias monomarca.\n\nNa temporada inaugural da Porsche World Series, Larry ten Voorde integra a Manthey Racing com o número 25, ao lado de Robert de Haan. A Manthey aposta em um especialista na Cup, capaz de contribuir para a evolução da dupla e de transformar a experiência de corridas sprint em resultados.",
+      "source": "https://en.wikipedia.org/wiki/Larry_ten_Voorde",
+      "photo": "assets/pws-2027/biografias/voorde.webp"
+    },
+    "Robert de Haan": {
+      "birth": "22/06/2006",
+      "place": "Eerbeek, Países Baixos",
+      "text": "De Haan pertence a uma geração que passou rapidamente do kart para os carros de competição. Sua formação incluiu provas de turismo e as categorias Porsche, nas quais começou a disputar corridas ainda muito jovem.\nO neerlandês evoluiu nas séries monomarca, ganhando experiência com o comportamento do 911, a gestão de pneus e a disputa de classificações apertadas. Em 2024, conquistou o campeonato de estreantes da Porsche Mobil 1 Supercup, decidido na etapa final em Monza.\nSua participação na Carrera Cup Deutschland e na Supercup proporcionou contato com adversários experientes e com uma ampla variedade de circuitos europeus.\n\nNa temporada inaugural da Porsche World Series, Robert de Haan integra a Manthey Racing com o número 2, ao lado de Larry ten Voorde. A PWS oferece um palco para medir essa evolução diante de campeões consagrados. Na Manthey, ele divide a garagem com um dos pilotos mais vitoriosos da história recente da Supercup.",
+      "source": "https://www.driverdb.com/drivers/robert-de-haan",
+      "photo": "assets/pws-2027/biografias/de-haan.webp"
+    },
+    "Laurin Heinrich": {
+      "birth": "26/09/2001",
+      "place": "Kürnach, Alemanha",
+      "text": "Heinrich iniciou a trajetória nas competições de base e ingressou no ambiente Porsche por meio da Sports Cup e da Carrera Cup Deutschland. Seu desempenho nas categorias monomarca abriu caminho para o programa de jovens pilotos da fabricante.\nEm 2022, conquistou a Carrera Cup Deutschland. No ano seguinte, passou pelo DTM e ampliou sua experiência ao volante do 911 GT3 R, antes de integrar a AO Racing no campeonato norte-americano de endurance.\nEm 2024, foi campeão de pilotos da classe GTD Pro da IMSA com o Porsche Rexy. A experiência norte-americana também o aproximou do programa de protótipos da Porsche, no qual passou a atuar em 2026.\n\nNa temporada inaugural da Porsche World Series, Laurin Heinrich integra a AO Racing com o número 77, ao lado de Harry King. Com a AO Racing na PWS, Heinrich reencontra as características da Cup e a identidade visual que marcou sua campanha na IMSA.",
+      "source": "https://racing.porsche.com/en-US/drivers/laurin-heinrich",
+      "photo": "assets/pws-2027/biografias/heinrich.webp"
+    },
+    "Harry King": {
+      "birth": "20/01/2001",
+      "place": "Holyport, Inglaterra, Reino Unido",
+      "text": "King desenvolveu suas habilidades nos campeonatos britânicos de base, passando pela Ginetta Junior e por carros de turismo esportivos antes de ingressar no universo Porsche. Foi selecionado para o programa Junior da Carrera Cup GB para 2020 e 2021.\nA temporada de 2020 confirmou seu potencial com o título da Carrera Cup GB. A passagem posterior pela Supercup e por campeonatos nacionais europeus permitiu-lhe competir regularmente em pistas internacionais.\nCom a transição para os GT3, acrescentou provas de resistência à experiência em corridas curtas. A combinação de classificações rápidas e disputas próximas faz parte do aprendizado que construiu ao longo das séries monomarca.\n\nNa temporada inaugural da Porsche World Series, Harry King integra a AO Racing com o número 19, ao lado de Laurin Heinrich. A AO Racing reúne King e Heinrich em dois Rexy verdes, uma dupla com experiência relevante no ecossistema Porsche.",
+      "source": "https://racing.porsche.com/drivers/harry-king",
+      "photo": "assets/pws-2027/biografias/king.webp"
+    },
+    "Alessandro Ghiretti": {
+      "birth": "18/01/2002",
+      "place": "Montauban, França",
+      "text": "Ghiretti começou no kart e seguiu para os monopostos, competindo em campeonatos de Fórmula 4 na Europa e na Ásia. A mudança para as corridas Porsche representou uma nova etapa, em que pôde desenvolver experiência com carros de motor traseiro.\nO francês passou pela Carrera Cup France e pela Supercup. Selecionado como Porsche Junior para 2024, recebeu apoio do programa de desenvolvimento da fabricante e disputou três campeonatos monomarca naquele ano, incluindo provas na Ásia.\nConquistou o título da Carrera Cup France em 2024 e, em 2025, conquistou a Porsche Mobil 1 Supercup. Depois ampliou o currículo em GTs. A convivência com diferentes equipes e circuitos internacionais contribuiu para sua formação como piloto profissional.\n\nNa temporada inaugural da Porsche World Series, Alessandro Ghiretti integra a Absolute Racing com o número 12, ao lado de Gianmarco Quaresmini. Na Absolute, sua experiência em campeonatos asiáticos é particularmente relevante para a identidade internacional da equipe.",
+      "source": "https://racing.porsche.com/drivers/alessandro-ghiretti",
+      "photo": "assets/pws-2027/biografias/ghiretti.webp"
+    },
+    "Gianmarco Quaresmini": {
+      "birth": "11/02/1996",
+      "place": "Brescia, Itália",
+      "text": "Quaresmini construiu boa parte de sua carreira na escola italiana de corridas Porsche. Em um campeonato com forte tradição de especialistas locais, consolidou-se como um competidor capaz de disputar vitórias e títulos.\nEm 2018, conquistou a Porsche Carrera Cup Italia, encerrando a temporada em Imola. Voltou a vencer o campeonato em 2022, confirmação de que seu desempenho não se limitava a uma única campanha de destaque.\nA experiência nas pistas italianas foi complementada por participações na Porsche Mobil 1 Supercup. Nessas provas, enfrentou pilotos de diferentes campeonatos nacionais com o mesmo modelo de carro.\n\nNa temporada inaugural da Porsche World Series, Gianmarco Quaresmini integra a Absolute Racing com o número 32, ao lado de Alessandro Ghiretti. A Absolute conta com seu conhecimento acumulado do 911 Cup para trabalhar ao lado de Ghiretti, combinando experiência e renovação.",
+      "source": "https://www.driverdb.com/drivers/gianmarco-quaresmini",
+      "photo": "assets/pws-2027/biografias/quaresmini.webp"
+    },
+    "Bastian Buus": {
+      "birth": "20/06/2003",
+      "place": "Kolding, Dinamarca",
+      "text": "Buus passou pelo kart e pela formação em carros de competição antes de se estabelecer na estrutura de desenvolvimento da Porsche. A passagem por categorias GT4 e pela Carrera Cup Deutschland permitiu-lhe evoluir em um ambiente de competição internacional.\nSelecionado como Porsche Junior para 2023, venceu a Porsche Mobil 1 Supercup naquele ano com a Lechner Racing. A campanha consolidou o dinamarquês entre os nomes mais promissores das categorias monomarca.\nPosteriormente, ampliou sua experiência com o 911 GT3 R, participando de competições de GT e endurance, inclusive com a Origine Motorsport na Ásia.\n\nNa temporada inaugural da Porsche World Series, Bastian Buus integra a Origine Motorsport com o número 33, ao lado de Ye Yifei. A inscrição pela Origine reúne um campeão recente da Supercup e um piloto chinês com experiência em protótipos. O dinamarquês terá o #33.",
+      "source": "https://racing.porsche.com/drivers/bastian-buus",
+      "photo": "assets/pws-2027/biografias/buus.webp"
+    },
+    "Ye Yifei": {
+      "birth": "16/06/2000",
+      "place": "Xi’an, China",
+      "text": "Ye iniciou no kart na China, onde conquistou títulos nacionais, antes de se mudar para a Europa para disputar as categorias de formação. Em 2016, venceu a Fórmula 4 francesa e passou por campeonatos de Fórmula Renault e Fórmula 3.\nApós conquistar a Euroformula Open em 2020, mudou seu foco para o endurance. Em 2021, venceu os campeonatos de LMP2 da Asian Le Mans Series e da European Le Mans Series. Naquele ano, esteve perto da vitória de classe em Le Mans.\nA progressão aos protótipos da classe principal incluiu a passagem pela JOTA e a chegada à Ferrari como piloto oficial. Em 2025, integrou a tripulação vencedora das 24 Horas de Le Mans, tornando-se o primeiro chinês a vencer a prova na classificação geral.\n\nNa temporada inaugural da Porsche World Series, Ye Yifei integra a Origine Motorsport com o número 38, ao lado de Bastian Buus. Sua presença na Origine leva ao grid um representante chinês de destaque internacional, agora encarando o desafio das corridas sprint da Cup.",
+      "source": "https://www.w-racingteam.com/racing/drivers/yifei-ye-259",
+      "photo": "assets/pws-2027/biografias/yifei.webp"
+    },
+    "Sven Müller": {
+      "birth": "07/02/1992",
+      "place": "Mainz, Alemanha",
+      "text": "Müller começou no kart e competiu em monopostos antes de integrar o programa Porsche Junior. A mudança para as corridas de 911 permitiu-lhe transformar sua formação em uma carreira de carros esportivos.\nO ano de 2016 foi decisivo: conquistou a Porsche Mobil 1 Supercup e a Carrera Cup Deutschland na mesma temporada. Os resultados contribuíram para sua promoção a piloto oficial da Porsche em 2017.\nNas provas de GT3, acumulou experiência em campeonatos europeus e corridas longas, incluindo programas no Nürburgring. A relação com a Falken acrescentou conhecimento das exigências específicas da Nordschleife.\n\nNa temporada inaugural da Porsche World Series, Sven Müller integra a Falken Motorsports com o número 54, ao lado de Klaus Bachler. Na PWS, retorna a uma categoria que conhece profundamente e divide a garagem com outro especialista em Porsche, Klaus Bachler.",
+      "source": "https://racing.porsche.com/drivers/sven-mueller",
+      "photo": "assets/pws-2027/biografias/müller.webp"
+    },
+    "Klaus Bachler": {
+      "birth": "27/07/1991",
+      "place": "Unzmarkt, Áustria",
+      "text": "Bachler teve formação no kart e nos monopostos, passando pela Fórmula ADAC e pela Fórmula 3 antes de ingressar nas categorias Porsche. Como integrante do programa de jovens pilotos, disputou campeonatos nacionais e internacionais de 911 Cup.\nSua trajetória nos GTs inclui provas do ADAC GT Masters, do GT World Challenge e do Nürburgring. Ao longo dos anos, desenvolveu experiência em diferentes formatos de corrida e em carros preparados por equipes distintas.\nEm 2024, conquistou o título mundial da classe LMGT3 do FIA WEC pela Manthey PureRxcing, ao lado de Joel Sturm e Alex Malykhin. A conquista consolidou a experiência do austríaco em endurance.\n\nNa temporada inaugural da Porsche World Series, Klaus Bachler integra a Falken Motorsports com o número 44, ao lado de Sven Müller. A Falken traz Bachler ao formato sprint, aproveitando a familiaridade do piloto com a marca e com as exigências da Porsche.",
+      "source": "https://racing.porsche.com/drivers/klaus-bachler",
+      "photo": "assets/pws-2027/biografias/bachler.webp"
+    },
+    "Dorian Boccolacci": {
+      "birth": "09/09/1998",
+      "place": "Cannes, França",
+      "text": "Boccolacci iniciou sua trajetória no kart, conquistando resultados em campeonatos internacionais, antes de disputar as categorias de formação de monopostos. Passou pela Fórmula 3, pela GP3 e pela Fórmula 2, enfrentando grids de alto nível.\nA mudança para os carros esportivos aconteceu depois desse ciclo. Em 2021, passou a competir nas categorias Porsche e se tornou um dos protagonistas da Carrera Cup France.\nEm 2023, conquistou o título francês com a CLRT. A evolução posterior para as corridas de GT3 trouxe novos desafios, entre eles o trabalho em corridas de longa duração e a adaptação a diferentes companheiros.\n\nNa temporada inaugural da Porsche World Series, Dorian Boccolacci integra a Schumacher CLRT com o número 98, ao lado de Marvin Klein. Na Schumacher CLRT, o #98 representa a continuidade de uma relação esportiva que já produziu um campeonato de Cup na vida real.",
+      "source": "https://www.dorianboccolacci.com/presentation/?lang=en",
+      "photo": "assets/pws-2027/biografias/boccolacci.webp"
+    },
+    "Marvin Klein": {
+      "birth": "21/06/1999",
+      "place": "Aubagne / Saint-Maximin-la-Sainte-Baume, França (fontes divergem)",
+      "text": "Klein construiu sua carreira nas categorias francesas e no ambiente Porsche, tornando-se um nome conhecido nas provas monomarca. A especialização na Cup foi decisiva para o seu desenvolvimento em corridas sprint.\nConquistou a Porsche Carrera Cup France em duas temporadas consecutivas, 2021 e 2022. A experiência acumulada permitiu expandir sua atuação a outros campeonatos europeus, inclusive a Supercup.\nEm 2024, terminou em terceiro na Supercup, com vitória em Spa-Francorchamps e cinco pódios. A campanha foi seguida pela transferência à BWT Lechner Racing para 2025.\n\nNa temporada inaugural da Porsche World Series, Marvin Klein integra a Schumacher CLRT com o número 74, ao lado de Dorian Boccolacci. A dupla francesa da Schumacher reúne dois campeões da Carrera Cup France. Klein ocupa o #74 e chega com um currículo que se encaixa na proposta monomarca.",
+      "source": "https://www.lechnerracing.com/news/detail/marvin-klein-joins-bwt-lechner-racing-for-2025",
+      "photo": "assets/pws-2027/biografias/klein.webp"
+    },
+    "Simone Iaquinta": {
+      "birth": "22/10/1990",
+      "place": "Castrovillari, Itália",
+      "text": "Iaquinta iniciou a carreira no automobilismo italiano, passando por categorias de formação, monopostos e protótipos. A variedade de carros permitiu-lhe desenvolver uma base técnica antes de concentrar sua atuação nas corridas Porsche.\nNa Carrera Cup Italia, tornou-se um dos pilotos mais experientes do grid e conquistou os campeonatos de 2019 e 2020. Ao longo de sucessivas temporadas, acumulou vitórias e disputas diretas com os principais nomes da série.\nTambém participou da Porsche Mobil 1 Supercup, levando sua experiência das provas italianas a circuitos internacionais. Sua carreira inclui ainda participações em outras categorias de carros esportivos.\n\nNa temporada inaugural da Porsche World Series, Simone Iaquinta integra a Dinamic GT com o número 88, ao lado de Marco Giltrap. A Dinamic terá no #88 um piloto com longa experiência na Cup, enquanto Marco Giltrap representa uma geração mais jovem.",
+      "source": "https://www.acisport.it/en/Cisp/protagonists/2015/1529/simone-iaquinta",
+      "photo": "assets/pws-2027/biografias/iaquinta.webp"
+    },
+    "Marco Giltrap": {
+      "birth": "17/01/2004",
+      "place": "Auckland, Nova Zelândia",
+      "text": "Giltrap desenvolveu sua carreira no automobilismo da Nova Zelândia e avançou para as categorias de carros esportivos da região. O contato com campeonatos Porsche e Lamborghini acelerou a sua formação em carros de competição.\nEm 2023, conquistou o título da Porsche Michelin Sprint Challenge Australia, com quatro vitórias, e o Jim Richards Enduro Cup. O resultado abriu caminho para a Porsche Carrera Cup Australia em 2024.\nTambém competiu na Lamborghini Super Trofeo Asia e ganhou experiência internacional em provas Porsche na Europa. A passagem por campeonatos em diferentes países ampliou sua adaptação a pistas e formatos de corrida.\n\nNa temporada inaugural da Porsche World Series, Marco Giltrap integra a Dinamic GT com o número 66, ao lado de Simone Iaquinta. Na PWS, Giltrap leva a bandeira neozelandesa para a Dinamic GT e terá a oportunidade de trabalhar com um bicampeão italiano da Cup.",
+      "source": "https://racing.porsche.com/en-NZ/drivers/marco-giltrap",
+      "photo": "assets/pws-2027/biografias/giltrap.webp"
+    },
+    "Adam Adelson": {
+      "birth": "01/02/1997",
+      "place": "Los Angeles, Califórnia, Estados Unidos",
+      "text": "Engenheiro mecânico de formação, Adelson ingressou no automobilismo de competição em 2020. Desenvolveu sua carreira na América do Norte por meio das corridas de GT, relacionando seu interesse pela dinâmica veicular ao aprendizado na pista.\nNa Wright Motorsports, estabeleceu uma parceria com Elliott Skeer e disputou campeonatos de GT e provas da IMSA. Em 2024, conquistou uma vitória na classe GTD em Indianápolis, um marco de sua evolução nas corridas de resistência.\nEm 2025, adquiriu a Wright Motorsports de seu fundador, John Wright, assumindo a condição de proprietário e piloto. Também conquistou o título GTDX do IMSA VP Racing SportsCar Challenge naquele ano.\n\nNa temporada inaugural da Porsche World Series, Adam Adelson integra a Wright Motorsports com o número 20, ao lado de Tom Sargent. Na PWS, Adelson representa a Wright ao lado de Tom Sargent, com a experiência singular de quem também participa da direção de uma equipe profissional.",
+      "source": "https://www.imsa.com/news/2025/08/27/adelson-heads-to-fall-pursuing-dual-driving-wright-motorsports-team-growth/",
+      "photo": "assets/pws-2027/biografias/adelson.webp"
+    },
+    "Tom Sargent": {
+      "birth": "01/11/2001",
+      "place": "Austrália — cresceu em Young, Nova Gales do Sul; cidade natal não confirmada",
+      "text": "Sargent começou no automobilismo australiano e passou por competições de formação antes de ingressar no ambiente Porsche. As corridas monomarca ofereceram a base para sua progressão internacional.\nEm 2021, conquistou o campeonato australiano de Fórmula Ford. Em 2022, conquistou a Porsche Michelin Sprint Challenge Australia e, no ano seguinte, foi vice-campeão da Carrera Cup North America. Sua evolução chamou a atenção do programa de seleção de jovens pilotos da Porsche Motorsport North America.\nCom a transição aos GT3, participou de provas de endurance e integrou a Wright Motorsports em corridas da IMSA. Em 2025, esteve na tripulação que terminou em segundo na classe GTD das 24 Horas de Daytona.\n\nNa temporada inaugural da Porsche World Series, Tom Sargent integra a Wright Motorsports com o número 16, ao lado de Adam Adelson. A inscrição #16 combina sua experiência recente em Cup e GT3 com a familiaridade de já ter trabalhado com a estrutura norte-americana.",
+      "source": "https://porschecarreracup.us/saluting-the-sarge/",
+      "photo": "assets/pws-2027/biografias/sargent.webp"
+    },
+    "Carlos Prestes": {
+      "birth": "30/05/2005",
+      "place": "Curitiba, Paraná, Brasil",
+      "text": "Carlos Prestes desenvolveu sua paixão pelo automobilismo em 2019 e começou a dedicar-se aos simuladores em 2022. A prática em simuladores tornou-se sua principal escola de pilotagem, proporcionando contato com diferentes circuitos, carros e situações de corrida.\nEm 2026, mudou-se para os Estados Unidos. Na trajetória definida para o universo da PWS, participou de testes privados com carros GT3 junto a equipes da IMSA, mas não firmou contrato profissional naquela ocasião. A formação do brasileiro é marcada pelo automobilismo virtual, sem resultados profissionais em pista apresentados para este perfil.\nA Porsche World Series representa um novo capítulo: a estreia em uma temporada completa da categoria monomarca, com o 911 GT3 Cup e a oportunidade de enfrentar pilotos experientes em corridas sprint.\nNa temporada inaugural de 2027, Prestes integra a RS1 (Rennsport One) com o número 9 e divide a equipe com Rubens Barrichello. O Porsche leva o apoio pessoal da HOUS Cars Group. Interlagos, na penúltima etapa, será a corrida em casa do brasileiro.",
+      "source": "",
+      "photo": "assets/pws-2027/biografias/prestes.webp"
+    },
+    "Rubens Barrichello": {
+      "birth": "23/05/1972",
+      "place": "São Paulo, Brasil",
+      "text": "Barrichello iniciou no kart brasileiro e seguiu para os monopostos europeus, conquistando o campeonato britânico de Fórmula 3 em 1991. Estreou na Fórmula 1 pela Jordan em 1993 e passou pela Stewart antes de chegar à Ferrari.\nEntre 2000 e 2005, integrou a Ferrari ao lado de Michael Schumacher. Venceu pela primeira vez no GP da Alemanha de 2000, terminou duas temporadas como vice-campeão mundial e participou do período de domínio da equipe italiana.\nDepois de correr pela Honda, conquistou duas vitórias com a Brawn GP em 2009 e encerrou sua trajetória na F1 pela Williams em 2011. Posteriormente, disputou a IndyCar e retornou ao automobilismo brasileiro, onde venceu os títulos da Stock Car em 2014 e 2022.\n\nNa temporada inaugural da Porsche World Series, Rubens Barrichello integra a RS1 (Rennsport One) com o número 11, ao lado de Carlos Prestes. Na RS1, o brasileiro assume o #11 e forma uma dupla nacional com Carlos Prestes. Sua experiência em diferentes gerações de carros e campeonatos é um dos elementos centrais desta inscrição fictícia.",
+      "source": "https://www.formula1.com/en/drivers/hall-of-fame/rubens-barrichello",
+      "photo": "assets/pws-2027/biografias/barrichelo.webp"
+    }
+  }
+}
