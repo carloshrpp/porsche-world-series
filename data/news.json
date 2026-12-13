@@ -2,6 +2,485 @@
   "season": 2027,
   "articles": [
     {
+      "id": "bathurst-2027-king-vitoria",
+      "title": "Harry King vence em Bathurst e mantém campanha perfeita",
+      "subtitle": "AO Racing conquista a segunda vitória em duas etapas.",
+      "category": "Corridas",
+      "date": "2027-03-14",
+      "tags": [
+        "Bathurst",
+        "Austrália",
+        "2027"
+      ],
+      "drivers": [
+        "Harry King",
+        "Robert de Haan",
+        "Fernando Alonso"
+      ],
+      "teams": [
+        "AO Racing",
+        "Manthey Racing",
+        "Porsche Penske Motorsport"
+      ],
+      "gps": [
+        2
+      ],
+      "image": "assets/pws-2027/bathurst/chegada.webp",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Harry King venceu o GP da Austrália após 18 voltas em Mount Panorama, com 39:56.628. Robert de Haan terminou 0.419 segundo atrás, e Fernando Alonso completou o pódio a 1.165 segundo."
+        },
+        {
+          "type": "paragraph",
+          "text": "O britânico soma 50 pontos em duas etapas. A vitória em Bathurst, depois da estreia no Bahrein, consolida sua liderança no início da temporada."
+        },
+        {
+          "type": "image",
+          "image": "assets/pws-2027/bathurst/t1.webp",
+          "caption": "Pelotão na primeira curva"
+        }
+      ],
+      "author": "Redação PWS",
+      "format": "standard"
+    },
+    {
+      "id": "bathurst-2027-manthey",
+      "title": "De Haan leva Manthey ao pódio; Ten Voorde fecha em quinto",
+      "subtitle": "Equipe soma 28 pontos na Austrália.",
+      "category": "Corridas",
+      "date": "2027-03-14",
+      "tags": [
+        "Bathurst",
+        "Austrália",
+        "2027"
+      ],
+      "drivers": [
+        "Robert de Haan",
+        "Larry ten Voorde"
+      ],
+      "teams": [
+        "Manthey Racing"
+      ],
+      "gps": [
+        2
+      ],
+      "image": "assets/pws-2027/bathurst/manthey-ao.webp",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Robert de Haan saiu da primeira fila e terminou em segundo, a menos de meio segundo de King. Larry ten Voorde avançou da sexta para a quinta posição."
+        },
+        {
+          "type": "paragraph",
+          "text": "A Manthey soma 56 pontos após as duas primeiras etapas e segue na disputa pelo campeonato de equipes."
+        },
+        {
+          "type": "image",
+          "image": "assets/pws-2027/bathurst/ten-voorde.webp",
+          "caption": "Larry ten Voorde em Bathurst"
+        }
+      ],
+      "author": "Redação PWS",
+      "format": "standard"
+    },
+    {
+      "id": "bathurst-2027-penske",
+      "title": "Alonso conquista pódio e Vettel registra a volta mais rápida",
+      "subtitle": "Penske encerra Bathurst com terceiro e quarto lugares.",
+      "category": "Corridas",
+      "date": "2027-03-14",
+      "tags": [
+        "Bathurst",
+        "Austrália",
+        "2027"
+      ],
+      "drivers": [
+        "Fernando Alonso",
+        "Sebastian Vettel"
+      ],
+      "teams": [
+        "Porsche Penske Motorsport"
+      ],
+      "gps": [
+        2
+      ],
+      "image": "assets/pws-2027/bathurst/penske.webp",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Fernando Alonso converteu o terceiro lugar do grid em seu primeiro pódio da PWS. Sebastian Vettel terminou em quarto, a 1.640 segundo do vencedor."
+        },
+        {
+          "type": "paragraph",
+          "text": "O alemão registrou a melhor volta da prova, 2:11.367. A Penske soma 54 pontos no campeonato de equipes."
+        }
+      ],
+      "author": "Redação PWS",
+      "format": "standard"
+    },
+    {
+      "id": "bathurst-2027-absolute",
+      "title": "Ghiretti e Quaresmini colocam a Absolute na zona de pontos",
+      "subtitle": "Os dois carros da equipe pontuam em Mount Panorama.",
+      "category": "Corridas",
+      "date": "2027-03-14",
+      "tags": [
+        "Bathurst",
+        "Austrália",
+        "2027"
+      ],
+      "drivers": [
+        "Alessandro Ghiretti",
+        "Gianmarco Quaresmini"
+      ],
+      "teams": [
+        "Absolute Racing"
+      ],
+      "gps": [
+        2
+      ],
+      "image": "assets/pws-2027/bathurst/ghiretti.webp",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Alessandro Ghiretti terminou em sexto, enquanto Gianmarco Quaresmini foi promovido ao décimo lugar na classificação definitiva. A Absolute conquista nove pontos na etapa australiana."
+        },
+        {
+          "type": "paragraph",
+          "text": "O resultado marca a entrada da equipe na pontuação do campeonato, após terminar fora dos dez primeiros no Bahrein."
+        },
+        {
+          "type": "image",
+          "image": "assets/pws-2027/bathurst/quaresmini-muller.webp",
+          "caption": "Quaresmini e Müller em pista"
+        }
+      ],
+      "author": "Redação PWS",
+      "format": "standard"
+    },
+    {
+      "id": "bathurst-2027-origine",
+      "title": "Origine pontua com os dois carros na Austrália",
+      "subtitle": "Ye Yifei e Bastian Buus avançam na classificação definitiva.",
+      "category": "Corridas",
+      "date": "2027-03-14",
+      "tags": [
+        "Bathurst",
+        "Austrália",
+        "2027"
+      ],
+      "drivers": [
+        "Ye Yifei",
+        "Bastian Buus"
+      ],
+      "teams": [
+        "Origine Motorsport"
+      ],
+      "gps": [
+        2
+      ],
+      "image": "assets/pws-2027/bathurst/ye.webp",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ye Yifei terminou em sétimo e Bastian Buus em nono na classificação homologada. A dupla garantiu oito pontos para a Origine, que soma 14 na temporada."
+        },
+        {
+          "type": "paragraph",
+          "text": "A equipe volta a ter os dois carros na zona de pontuação, assim como no Bahrein."
+        },
+        {
+          "type": "image",
+          "image": "assets/pws-2027/bathurst/buus.webp",
+          "caption": "Bastian Buus em Bathurst"
+        }
+      ],
+      "author": "Redação PWS",
+      "format": "standard"
+    },
+    {
+      "id": "bathurst-2027-heinrich",
+      "title": "Heinrich amplia a vantagem da AO Racing no Mundial",
+      "subtitle": "Oitavo lugar complementa a vitória de King.",
+      "category": "Corridas",
+      "date": "2027-03-14",
+      "tags": [
+        "Bathurst",
+        "Austrália",
+        "2027"
+      ],
+      "drivers": [
+        "Laurin Heinrich",
+        "Harry King"
+      ],
+      "teams": [
+        "AO Racing"
+      ],
+      "gps": [
+        2
+      ],
+      "image": "assets/pws-2027/bathurst/heinrich.webp",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Laurin Heinrich terminou em oitavo na classificação definitiva e somou quatro pontos. Com a vitória de Harry King, a AO Racing conquistou 29 pontos no fim de semana."
+        },
+        {
+          "type": "paragraph",
+          "text": "A equipe lidera o Mundial com 62 pontos, seis à frente da Manthey."
+        }
+      ],
+      "author": "Redação PWS",
+      "format": "standard"
+    },
+    {
+      "id": "bathurst-2027-pelotao",
+      "title": "Mount Panorama exige precisão do pelotão intermediário",
+      "subtitle": "Todos os 20 pilotos completam a distância.",
+      "category": "Corridas",
+      "date": "2027-03-14",
+      "tags": [
+        "Bathurst",
+        "Austrália",
+        "2027"
+      ],
+      "drivers": [
+        "Sven Müller",
+        "Dorian Boccolacci",
+        "Marvin Klein",
+        "Marco Giltrap",
+        "Simone Iaquinta",
+        "Klaus Bachler",
+        "Adam Adelson",
+        "Tom Sargent"
+      ],
+      "teams": [
+        "Falken Motorsports",
+        "Schumacher CLRT",
+        "Dinamic GT",
+        "Wright Motorsports"
+      ],
+      "gps": [
+        2
+      ],
+      "image": "assets/pws-2027/bathurst/montanha.webp",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Sven Müller e Dorian Boccolacci terminaram em 12º e 13º, à frente de Marvin Klein, 14º. Marco Giltrap e Simone Iaquinta foram 15º e 16º."
+        },
+        {
+          "type": "paragraph",
+          "text": "Klaus Bachler, Adam Adelson e Tom Sargent completaram a corrida em 17º, 18º e 19º. Todos os 20 carros percorreram as 18 voltas."
+        },
+        {
+          "type": "image",
+          "image": "assets/pws-2027/bathurst/klein.webp",
+          "caption": "Marvin Klein junto ao muro"
+        },
+        {
+          "type": "image",
+          "image": "assets/pws-2027/bathurst/adelson.webp",
+          "caption": "Adam Adelson em Mount Panorama"
+        }
+      ],
+      "author": "Redação PWS",
+      "format": "standard"
+    },
+    {
+      "id": "bathurst-2027-rs1",
+      "title": "RS1 encerra Bathurst sem pontos e mira evolução em Portugal",
+      "subtitle": "Prestes termina em 11º na classificação ajustada; Barrichello é 20º.",
+      "category": "Corridas",
+      "date": "2027-03-14",
+      "tags": [
+        "Bathurst",
+        "Austrália",
+        "2027"
+      ],
+      "drivers": [
+        "Carlos Prestes",
+        "Rubens Barrichello"
+      ],
+      "teams": [
+        "RS1 (Rennsport One)"
+      ],
+      "gps": [
+        2
+      ],
+      "image": "assets/pws-2027/bathurst/prestes.webp",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Carlos Prestes encerrou a etapa australiana em 11º após ajuste esportivo acordado para corrigir a posição de largada no simulador. O resultado preserva as seis posições recuperadas em relação ao grid oficial, no qual era 17º. Rubens Barrichello foi 20º."
+        },
+        {
+          "type": "paragraph",
+          "text": "Prestes relatou desgaste dos pneus e uma rodada na Skyline, sem penalidade esportiva. A RS1 mantém seis pontos no campeonato e concentra o trabalho na preparação para Portimão."
+        }
+      ],
+      "author": "Redação PWS",
+      "format": "standard"
+    },
+    {
+      "id": "bathurst-2027-pole",
+      "title": "Harry King garante a pole em Bathurst por 0.028 segundo",
+      "subtitle": "De Haan divide a primeira fila com o líder do campeonato.",
+      "category": "Corridas",
+      "date": "2027-03-13",
+      "tags": [
+        "Bathurst",
+        "Austrália",
+        "2027"
+      ],
+      "drivers": [
+        "Harry King",
+        "Robert de Haan",
+        "Fernando Alonso",
+        "Sebastian Vettel"
+      ],
+      "teams": [
+        "AO Racing",
+        "Manthey Racing",
+        "Porsche Penske Motorsport"
+      ],
+      "gps": [
+        2
+      ],
+      "image": "assets/pws-2027/bathurst/largada.webp",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Imagem de capa: registro da corrida de domingo, utilizado como ilustração da sessão."
+        },
+        {
+          "type": "paragraph",
+          "text": "Harry King registrou 2:11.300 na classificação de sábado e superou Robert de Haan por 0.028 segundo. Alonso e Vettel ocuparam a segunda fila."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ghiretti foi quinto, seguido de Ten Voorde. Giltrap garantiu o décimo lugar para a Dinamic, apenas 0.006 segundo à frente de Quaresmini."
+        }
+      ],
+      "author": "Redação PWS",
+      "format": "standard"
+    },
+    {
+      "id": "bathurst-2027-tl2",
+      "title": "King lidera o segundo treino livre em Mount Panorama",
+      "subtitle": "Vettel e De Haan completam os três primeiros.",
+      "category": "Corridas",
+      "date": "2027-03-12",
+      "tags": [
+        "Bathurst",
+        "Austrália",
+        "2027"
+      ],
+      "drivers": [
+        "Harry King",
+        "Sebastian Vettel",
+        "Robert de Haan"
+      ],
+      "teams": [
+        "AO Racing",
+        "Porsche Penske Motorsport",
+        "Manthey Racing"
+      ],
+      "gps": [
+        2
+      ],
+      "image": "assets/pws-2027/bathurst/manthey-ao.webp",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Imagem de capa: registro da corrida de domingo, utilizado como ilustração da sessão."
+        },
+        {
+          "type": "paragraph",
+          "text": "Harry King fechou a sexta-feira com 2:11.582 no TL2, seguido por Sebastian Vettel a 0.092 segundo e Robert de Haan a 0.139. Alonso foi quarto."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ghiretti avançou ao sexto lugar, enquanto Quaresmini fechou a sessão em décimo."
+        }
+      ],
+      "author": "Redação PWS",
+      "format": "standard"
+    },
+    {
+      "id": "bathurst-2027-tl1",
+      "title": "Alonso abre o fim de semana na liderança do TL1",
+      "subtitle": "Penske supera Manthey e AO Racing no primeiro treino.",
+      "category": "Corridas",
+      "date": "2027-03-12",
+      "tags": [
+        "Bathurst",
+        "Austrália",
+        "2027"
+      ],
+      "drivers": [
+        "Fernando Alonso",
+        "Robert de Haan",
+        "Harry King"
+      ],
+      "teams": [
+        "Porsche Penske Motorsport",
+        "Manthey Racing",
+        "AO Racing"
+      ],
+      "gps": [
+        2
+      ],
+      "image": "assets/pws-2027/bathurst/penske.webp",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Imagem de capa: registro da corrida de domingo, utilizado como ilustração da sessão."
+        },
+        {
+          "type": "paragraph",
+          "text": "Fernando Alonso liderou o primeiro treino livre com 2:12.084, apenas 0.053 segundo à frente de Robert de Haan. Harry King foi terceiro."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ye Yifei e Bastian Buus terminaram entre os nove primeiros, enquanto Boccolacci colocou a Schumacher CLRT no décimo lugar."
+        }
+      ],
+      "author": "Redação PWS",
+      "format": "standard"
+    },
+    {
+      "id": "bathurst-2027-previa",
+      "title": "PWS chega à montanha australiana para a segunda etapa",
+      "subtitle": "Mount Panorama recebe o campeonato de 12 a 14 de março.",
+      "category": "Calendário",
+      "date": "2027-03-11",
+      "tags": [
+        "Bathurst",
+        "Austrália",
+        "2027"
+      ],
+      "drivers": [],
+      "teams": [],
+      "gps": [
+        2
+      ],
+      "image": "assets/pws-2027/bathurst/panorama.webp",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A Porsche World Series desembarca em Bathurst para a segunda etapa da temporada inaugural. O traçado de Mount Panorama combina retas longas, desníveis e curvas cercadas por muros."
+        },
+        {
+          "type": "paragraph",
+          "text": "A programação prevê dois treinos livres na sexta-feira, classificação no sábado e corrida de 18 voltas no domingo."
+        }
+      ],
+      "author": "Redação PWS",
+      "format": "standard"
+    },
+    {
       "id": "bahrein-entrevista-prestes",
       "title": "Prestes valoriza os primeiros pontos e mantém os pés no chão",
       "subtitle": "Estreante brasileiro fala sobre liderança, contato e disputa com Vettel.",
