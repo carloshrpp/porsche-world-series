@@ -1,0 +1,38 @@
+{
+  "document": {
+    "id": "PWS-2027-R03-DEC",
+    "title": "GP de Portugal — Decisões dos comissários",
+    "category": "Decisões dos comissários",
+    "season": 2027,
+    "gp": 3,
+    "version": "1.0",
+    "file": "PWS_2027_R03_Decisoes_Comissarios.pdf",
+    "url": "assets/documentos/PWS_2027_R03_Decisoes_Comissarios.pdf"
+  },
+  "penalties": [
+    {
+      "round": 3,
+      "applyRound": 4,
+      "driver": "Bastian Buus",
+      "no": "33",
+      "gridDrop": 3,
+      "reason": "Causar colisão"
+    },
+    {
+      "round": 3,
+      "applyRound": 4,
+      "driver": "Ye Yifei",
+      "no": "38",
+      "gridDrop": 3,
+      "reason": "Causar colisão"
+    },
+    {
+      "round": 3,
+      "applyRound": 4,
+      "driver": "Sven Müller",
+      "no": "54",
+      "gridDrop": 3,
+      "reason": "Causar colisão"
+    }
+  ]
+}

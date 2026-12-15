@@ -2,6 +2,618 @@
   "season": 2027,
   "articles": [
     {
+      "id": "portimao-2027-analise",
+      "title": "Após três etapas, disputa pelo título se concentra em três equipes",
+      "subtitle": "Spa-Francorchamps será o próximo desafio do campeonato.",
+      "category": "Análises",
+      "date": "2027-04-12",
+      "tags": [
+        "Portugal",
+        "Portimão",
+        "Algarve",
+        "2027"
+      ],
+      "drivers": [
+        "Harry King",
+        "Larry ten Voorde",
+        "Sebastian Vettel",
+        "Fernando Alonso",
+        "Robert de Haan",
+        "Laurin Heinrich"
+      ],
+      "teams": [
+        "AO Racing",
+        "Manthey Racing",
+        "Porsche Penske Motorsport"
+      ],
+      "gps": [
+        3
+      ],
+      "image": "assets/pws-2027/portimao/voorde-liderando.webp",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Com três etapas concluídas, Harry King permanece na liderança com 68 pontos. Larry ten Voorde soma 53, enquanto Vettel e Alonso ocupam a terceira e a quarta posição, com 42 e 39 pontos."
+        },
+        {
+          "type": "paragraph",
+          "text": "AO Racing, Manthey e Penske estão separadas por apenas nove pontos na classificação de equipes. A próxima etapa será em Spa-Francorchamps, entre 30 de abril e 2 de maio."
+        },
+        {
+          "type": "image",
+          "image": "assets/pws-2027/portimao/entrevista-voorde.webp",
+          "caption": "Larry ten Voorde após a vitória"
+        }
+      ],
+      "author": "Redação PWS",
+      "format": "standard"
+    },
+    {
+      "id": "portimao-2027-vitoria",
+      "title": "Ten Voorde vence em Portimão e encerra sequência de King",
+      "subtitle": "Manthey conquista a primeira vitória da temporada; King e Vettel completam o pódio.",
+      "category": "Corridas",
+      "date": "2027-04-11",
+      "tags": [
+        "Portugal",
+        "Portimão",
+        "Algarve",
+        "2027"
+      ],
+      "drivers": [
+        "Larry ten Voorde",
+        "Harry King",
+        "Sebastian Vettel",
+        "Fernando Alonso"
+      ],
+      "teams": [
+        "Manthey Racing",
+        "AO Racing",
+        "Porsche Penske Motorsport"
+      ],
+      "gps": [
+        3
+      ],
+      "image": "assets/pws-2027/portimao/chegada.webp",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Larry ten Voorde converteu a pole position em vitória no GP de Portugal, completando as 20 voltas do Autódromo Internacional do Algarve em 36:14.324. Harry King cruzou a linha 3.101 segundos depois, seguido por Sebastian Vettel (+3.697) e Fernando Alonso (+4.491)."
+        },
+        {
+          "type": "paragraph",
+          "text": "A Manthey conquista sua primeira vitória na PWS. King mantém a liderança do campeonato, enquanto Ten Voorde reduz a diferença para 15 pontos. Laurin Heinrich terminou em quinto e Carlos Prestes em sexto."
+        },
+        {
+          "type": "image",
+          "image": "assets/pws-2027/portimao/voorde-liderando.webp",
+          "caption": "Ten Voorde em ação durante a prova"
+        },
+        {
+          "type": "image",
+          "image": "assets/pws-2027/portimao/largada.webp",
+          "caption": "Largada em Portimão"
+        }
+      ],
+      "author": "Redação PWS",
+      "format": "standard"
+    },
+    {
+      "id": "portimao-2027-podio",
+      "title": "King e Vettel completam o pódio em Portugal",
+      "subtitle": "AO Racing e Penske seguem na disputa pelas primeiras posições.",
+      "category": "Corridas",
+      "date": "2027-04-11",
+      "tags": [
+        "Portugal",
+        "Portimão",
+        "Algarve",
+        "2027"
+      ],
+      "drivers": [
+        "Larry ten Voorde",
+        "Harry King",
+        "Sebastian Vettel",
+        "Fernando Alonso"
+      ],
+      "teams": [
+        "Manthey Racing",
+        "AO Racing",
+        "Porsche Penske Motorsport"
+      ],
+      "gps": [
+        3
+      ],
+      "image": "assets/pws-2027/portimao/podio.webp",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Harry King, vencedor das duas primeiras etapas, terminou em segundo em Portimão. Sebastian Vettel conquistou o terceiro lugar, com Fernando Alonso em quarto, apenas 0.794 segundo atrás do companheiro de equipe."
+        },
+        {
+          "type": "paragraph",
+          "text": "Alonso registrou a melhor volta da corrida, 1:47.845, na décima passagem. O resultado mantém as três equipes da frente próximas na classificação."
+        },
+        {
+          "type": "image",
+          "image": "assets/pws-2027/portimao/coletiva.webp",
+          "caption": "Coletiva dos três primeiros"
+        }
+      ],
+      "author": "Redação PWS",
+      "format": "standard"
+    },
+    {
+      "id": "portimao-2027-campeonato",
+      "title": "King mantém a liderança; Manthey aproxima-se da AO Racing",
+      "subtitle": "A diferença entre as duas primeiras equipes cai para três pontos.",
+      "category": "Análises",
+      "date": "2027-04-11",
+      "tags": [
+        "Portugal",
+        "Portimão",
+        "Algarve",
+        "2027"
+      ],
+      "drivers": [
+        "Harry King",
+        "Larry ten Voorde",
+        "Sebastian Vettel",
+        "Fernando Alonso",
+        "Robert de Haan",
+        "Laurin Heinrich"
+      ],
+      "teams": [
+        "AO Racing",
+        "Manthey Racing",
+        "Porsche Penske Motorsport"
+      ],
+      "gps": [
+        3
+      ],
+      "image": "assets/pws-2027/portimao/disputa-podio.webp",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Harry King deixa Portugal com 68 pontos, contra 53 de Larry ten Voorde. Sebastian Vettel soma 42, Fernando Alonso 39 e Robert de Haan 34. Laurin Heinrich chega a 22 pontos."
+        },
+        {
+          "type": "paragraph",
+          "text": "No campeonato de equipes, a AO Racing tem 90 pontos, a Manthey 87 e a Penske 81. Após três etapas, as três equipes estão separadas por nove pontos."
+        }
+      ],
+      "author": "Redação PWS",
+      "format": "standard"
+    },
+    {
+      "id": "portimao-2027-rs1",
+      "title": "RS1 conquista oito pontos com sexto lugar de Prestes",
+      "subtitle": "Brasileiro conquista seu melhor resultado; Barrichello termina em 13º.",
+      "category": "Corridas",
+      "date": "2027-04-11",
+      "tags": [
+        "Portugal",
+        "Portimão",
+        "Algarve",
+        "2027"
+      ],
+      "drivers": [
+        "Carlos Prestes",
+        "Rubens Barrichello",
+        "Robert de Haan"
+      ],
+      "teams": [
+        "RS1 (Rennsport One)",
+        "Manthey Racing"
+      ],
+      "gps": [
+        3
+      ],
+      "image": "assets/pws-2027/portimao/prestes.webp",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Carlos Prestes avançou da nona posição do grid para o sexto lugar. O piloto da RS1 enfrentou desgaste acentuado dos pneus dianteiros e defendeu a posição de Robert de Haan, que terminou a apenas 0.583 segundo. Rubens Barrichello recuperou quatro posições e terminou em 13º."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na zona mista, Prestes destacou a dificuldade física da prova e o desgaste mais rápido que o previsto. O brasileiro afirmou que ainda há trabalho a fazer no carro, mas demonstrou confiança na equipe e no companheiro. A RS1 soma 14 pontos após três etapas."
+        },
+        {
+          "type": "image",
+          "image": "assets/pws-2027/portimao/entrevista-prestes.webp",
+          "caption": "Carlos Prestes após a prova"
+        },
+        {
+          "type": "image",
+          "image": "assets/pws-2027/portimao/barrichello.webp",
+          "caption": "Rubens Barrichello no Algarve"
+        }
+      ],
+      "author": "Redação PWS",
+      "format": "standard"
+    },
+    {
+      "id": "portimao-2027-origine",
+      "title": "Origine sofre duplo abandono em Portimão",
+      "subtitle": "Ye Yifei e Bastian Buus não completam a prova.",
+      "category": "Corridas",
+      "date": "2027-04-11",
+      "tags": [
+        "Portugal",
+        "Portimão",
+        "Algarve",
+        "2027"
+      ],
+      "drivers": [
+        "Ye Yifei",
+        "Bastian Buus",
+        "Rubens Barrichello",
+        "Marvin Klein"
+      ],
+      "teams": [
+        "Origine Motorsport",
+        "RS1 (Rennsport One)",
+        "Schumacher CLRT"
+      ],
+      "gps": [
+        3
+      ],
+      "image": "assets/pws-2027/portimao/incidente-origine.webp",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A Origine Motorsport encerrou o GP de Portugal sem pontuar, com os abandonos de Ye Yifei na terceira volta e de Bastian Buus na quarta. Ambos estiveram envolvidos em contatos na primeira curva."
+        },
+        {
+          "type": "paragraph",
+          "text": "Os comissários atribuíram responsabilidade aos dois pilotos da Origine em seus respectivos incidentes. Cada um perderá três posições no grid da próxima etapa, em Spa-Francorchamps."
+        }
+      ],
+      "author": "Redação PWS",
+      "format": "standard"
+    },
+    {
+      "id": "portimao-2027-incidentes",
+      "title": "Cinco abandonos marcam GP de Portugal",
+      "subtitle": "Quatro pilotos abandonam após incidentes associados à zebra da primeira curva.",
+      "category": "Corridas",
+      "date": "2027-04-11",
+      "tags": [
+        "Portugal",
+        "Portimão",
+        "Algarve",
+        "2027"
+      ],
+      "drivers": [
+        "Carlos Prestes",
+        "Alessandro Ghiretti",
+        "Marvin Klein",
+        "Ye Yifei",
+        "Bastian Buus",
+        "Sven Müller",
+        "Dorian Boccolacci"
+      ],
+      "teams": [
+        "RS1 (Rennsport One)",
+        "Absolute Racing",
+        "Schumacher CLRT",
+        "Origine Motorsport",
+        "Falken Motorsports"
+      ],
+      "gps": [
+        3
+      ],
+      "image": "assets/pws-2027/portimao/incidente-largada.webp",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Alessandro Ghiretti abandonou na primeira volta após um contato envolvendo também Carlos Prestes e Marvin Klein. O episódio foi considerado incidente de corrida, sem penalidades."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ye Yifei e Bastian Buus abandonaram nas voltas três e quatro. Na oitava volta, Sven Müller perdeu o controle após passar pela zebra interna da primeira curva e atingiu Dorian Boccolacci. Ambos abandonaram. Ao todo, 15 pilotos completaram a distância prevista."
+        },
+        {
+          "type": "image",
+          "image": "assets/pws-2027/portimao/incidente-muller.webp",
+          "caption": "Contato entre Müller e Boccolacci na primeira curva"
+        }
+      ],
+      "author": "Redação PWS",
+      "format": "standard"
+    },
+    {
+      "id": "portimao-2027-comissarios",
+      "title": "Comissários confirmam três penalidades para Spa",
+      "subtitle": "Buus, Yifei e Müller perderão três posições no grid da próxima etapa.",
+      "category": "FIA",
+      "date": "2027-04-11",
+      "tags": [
+        "Portugal",
+        "Portimão",
+        "Algarve",
+        "2027"
+      ],
+      "drivers": [
+        "Bastian Buus",
+        "Ye Yifei",
+        "Sven Müller",
+        "Dorian Boccolacci",
+        "Marvin Klein",
+        "Rubens Barrichello"
+      ],
+      "teams": [
+        "Origine Motorsport",
+        "Falken Motorsports",
+        "Schumacher CLRT",
+        "RS1 (Rennsport One)"
+      ],
+      "gps": [
+        3
+      ],
+      "image": "assets/pws-2027/portimao/incidente-muller.webp",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "As investigações do GP de Portugal foram concluídas. Bastian Buus, Ye Yifei e Sven Müller foram considerados predominantemente responsáveis por seus respectivos incidentes e receberam perda de três posições no grid da próxima etapa."
+        },
+        {
+          "type": "paragraph",
+          "text": "O contato da primeira volta entre Prestes, Ghiretti e Klein foi classificado como incidente de corrida. Barrichello, Klein e Boccolacci não foram penalizados pelos contatos em que foram atingidos. As decisões não modificam a classificação final de Portimão."
+        },
+        {
+          "type": "image",
+          "image": "assets/pws-2027/portimao/entrevista-muller.webp",
+          "caption": "Sven Müller na zona mista"
+        }
+      ],
+      "author": "Redação PWS",
+      "format": "standard"
+    },
+    {
+      "id": "portimao-2027-pole",
+      "title": "Ten Voorde conquista a pole no Algarve",
+      "subtitle": "Manthey supera AO Racing por 0.046 segundo.",
+      "category": "Classificação",
+      "date": "2027-04-10",
+      "tags": [
+        "Portugal",
+        "Portimão",
+        "Algarve",
+        "2027"
+      ],
+      "drivers": [
+        "Larry ten Voorde",
+        "Harry King",
+        "Sebastian Vettel",
+        "Fernando Alonso",
+        "Robert de Haan"
+      ],
+      "teams": [
+        "Manthey Racing",
+        "AO Racing",
+        "Porsche Penske Motorsport"
+      ],
+      "gps": [
+        3
+      ],
+      "image": "assets/pws-2027/portimao/voorde-qualy.webp",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Larry ten Voorde marcou 1:49.142 para conquistar a pole do GP de Portugal. Harry King ficou em segundo a 0.046 segundo, seguido por Sebastian Vettel (+0.104) e Fernando Alonso (+0.120). Robert de Haan completou os cinco primeiros."
+        },
+        {
+          "type": "paragraph",
+          "text": "A sessão definiu um grid apertado: os nove primeiros ficaram separados por 0.670 segundo. Marvin Klein foi sétimo, Alessandro Ghiretti oitavo e Carlos Prestes nono."
+        },
+        {
+          "type": "image",
+          "image": "assets/pws-2027/portimao/parque-fechado.webp",
+          "caption": "Os três primeiros da classificação"
+        }
+      ],
+      "author": "Redação PWS",
+      "format": "standard"
+    },
+    {
+      "id": "portimao-2027-qualy",
+      "title": "Penske ocupa a segunda fila e disputa vitória no Algarve",
+      "subtitle": "Vettel e Alonso largam lado a lado; seis carros das três primeiras equipes ocupam as três primeiras filas.",
+      "category": "Classificação",
+      "date": "2027-04-10",
+      "tags": [
+        "Portugal",
+        "Portimão",
+        "Algarve",
+        "2027"
+      ],
+      "drivers": [
+        "Sebastian Vettel",
+        "Fernando Alonso",
+        "Larry ten Voorde",
+        "Harry King",
+        "Robert de Haan",
+        "Laurin Heinrich"
+      ],
+      "teams": [
+        "Porsche Penske Motorsport",
+        "Manthey Racing",
+        "AO Racing"
+      ],
+      "gps": [
+        3
+      ],
+      "image": "assets/pws-2027/portimao/vettel-qualy.webp",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Sebastian Vettel e Fernando Alonso classificaram-se em terceiro e quarto, separados por apenas 0.016 segundo. A primeira fila ficou com Larry ten Voorde e Harry King. Robert de Haan e Laurin Heinrich formam a terceira fila."
+        },
+        {
+          "type": "paragraph",
+          "text": "A proximidade dos tempos aponta para uma disputa aberta nas primeiras posições. A corrida será disputada no domingo, às 14h locais."
+        }
+      ],
+      "author": "Redação PWS",
+      "format": "standard"
+    },
+    {
+      "id": "portimao-2027-tl1",
+      "title": "Alonso lidera o primeiro treino livre em Portimão",
+      "subtitle": "Penske abre o fim de semana com vantagem de 0.058 segundo.",
+      "category": "Corridas",
+      "date": "2027-04-09",
+      "tags": [
+        "Portugal",
+        "Portimão",
+        "Algarve",
+        "2027"
+      ],
+      "drivers": [
+        "Fernando Alonso",
+        "Larry ten Voorde",
+        "Harry King",
+        "Sebastian Vettel",
+        "Robert de Haan"
+      ],
+      "teams": [
+        "Porsche Penske Motorsport",
+        "Manthey Racing",
+        "AO Racing"
+      ],
+      "gps": [
+        3
+      ],
+      "image": "assets/pws-2027/portimao/aerea-1.webp",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Fernando Alonso registrou 1:49.683 no TL1 do GP de Portugal. Larry ten Voorde ficou em segundo, a 0.058 segundo, e Harry King terminou em terceiro, a 0.119. Vettel e De Haan completaram os cinco primeiros."
+        },
+        {
+          "type": "paragraph",
+          "text": "Os 20 pilotos registraram tempos na primeira sessão do fim de semana. A atividade marcou o início do trabalho de adaptação às curvas e mudanças de elevação do Algarve."
+        }
+      ],
+      "author": "Redação PWS",
+      "format": "standard"
+    },
+    {
+      "id": "portimao-2027-tl2",
+      "title": "King lidera TL2 e encerra sexta-feira na frente",
+      "subtitle": "AO Racing estabelece o melhor tempo do dia em 1:49.308.",
+      "category": "Corridas",
+      "date": "2027-04-09",
+      "tags": [
+        "Portugal",
+        "Portimão",
+        "Algarve",
+        "2027"
+      ],
+      "drivers": [
+        "Harry King",
+        "Larry ten Voorde",
+        "Sebastian Vettel",
+        "Fernando Alonso",
+        "Laurin Heinrich"
+      ],
+      "teams": [
+        "AO Racing",
+        "Manthey Racing",
+        "Porsche Penske Motorsport"
+      ],
+      "gps": [
+        3
+      ],
+      "image": "assets/pws-2027/portimao/aerea-2.webp",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Harry King liderou o segundo treino livre com 1:49.308. Larry ten Voorde ficou a 0.059 segundo e Sebastian Vettel a 0.121. Fernando Alonso e Laurin Heinrich fecharam os cinco primeiros."
+        },
+        {
+          "type": "paragraph",
+          "text": "A diferença entre os seis primeiros foi de 0.373 segundo. A classificação de sábado definirá a ordem de largada para a terceira etapa do campeonato."
+        }
+      ],
+      "author": "Redação PWS",
+      "format": "standard"
+    },
+    {
+      "id": "portimao-2027-previa",
+      "title": "Portimão recebe a terceira etapa da Porsche World Series",
+      "subtitle": "O Algarve coloca à prova o equilíbrio dos carros e a gestão dos pneus.",
+      "category": "Calendário",
+      "date": "2027-04-08",
+      "tags": [
+        "Portugal",
+        "Portimão",
+        "Algarve",
+        "2027"
+      ],
+      "drivers": [
+        "Harry King",
+        "Larry ten Voorde",
+        "Robert de Haan",
+        "Sebastian Vettel",
+        "Fernando Alonso"
+      ],
+      "teams": [
+        "AO Racing",
+        "Manthey Racing",
+        "Porsche Penske Motorsport"
+      ],
+      "gps": [
+        3
+      ],
+      "image": "assets/pws-2027/portimao/aerea-2.webp",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "O Autódromo Internacional do Algarve recebe a PWS entre 9 e 11 de abril. As mudanças de elevação, as curvas de diferentes velocidades e a gestão dos pneus serão elementos centrais do fim de semana."
+        },
+        {
+          "type": "paragraph",
+          "text": "Harry King chega à etapa com 50 pontos e duas vitórias. Manthey e Penske buscam reduzir a vantagem da AO Racing. A corrida tem início previsto para as 14h de domingo, horário de Portugal."
+        }
+      ],
+      "author": "Redação PWS",
+      "format": "standard"
+    },
+    {
+      "id": "portimao-2027-race-week",
+      "title": "Race Week: Porsche World Series chega a Portugal",
+      "subtitle": "Campeonato inicia a etapa europeia no Autódromo Internacional do Algarve.",
+      "category": "Temporada",
+      "date": "2027-04-05",
+      "tags": [
+        "Portugal",
+        "Portimão",
+        "Algarve",
+        "2027"
+      ],
+      "drivers": [],
+      "teams": [],
+      "gps": [
+        3
+      ],
+      "image": "assets/pws-2027/portimao/aerea-1.webp",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A Porsche World Series retorna à pista nesta semana, em Portimão. Depois de Bahrein e Bathurst, as dez equipes disputam a terceira etapa do calendário inaugural."
+        },
+        {
+          "type": "paragraph",
+          "text": "A programação começa na sexta-feira com dois treinos livres, seguida pela classificação de sábado e pela corrida de domingo."
+        }
+      ],
+      "author": "Redação PWS",
+      "format": "standard"
+    },
+    {
       "id": "bathurst-2027-king-vitoria",
       "title": "Harry King vence em Bathurst e mantém campanha perfeita",
       "subtitle": "AO Racing conquista a segunda vitória em duas etapas.",
