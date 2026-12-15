@@ -4,20 +4,9 @@ function tableDriverPic(d){return portraitAssets[d.name]?`<img class="pws-table-
 const base='assets/pws-2027/bahrein/';const pic=n=>base+'BAH_'+String(n).padStart(3,'0')+'.webp';
 Object.assign(teamMarks,{'Porsche Penske Motorsport':'assets/team-marks/0.svg','AO Racing':'assets/team-marks/1.svg','Origine Motorsport':'assets/team-marks/2.svg','Falken Motorsports':'assets/team-marks/3.svg','Schumacher CLRT':'assets/team-marks/4.svg','Wright Motorsports':'assets/team-marks/5.svg'});
 const rsmark='assets/pws-2027/rs1-mark.svg';teamMarks['RS1 (Rennsport One)']=rsmark;
-const articleCovers={'king':13,'ten-voorde':9,'vettel':21,'de-haan':4,'barrichello':26,'prestes':11};
-for(const a of editorialArticles){let k=a.id.replace('bahrein-entrevista-','');if(a.id.startsWith('bahrein-entrevista-')&&articleCovers[k]){let original=a.image;a.image=pic(articleCovers[k]);if(!a.blocks.some(b=>b.image===original))a.blocks.splice(1,0,{type:'image',image:original,caption:'Zona mista · GP do Bahrein 2027'});}}
-const podium=editorialArticles.find(a=>a.id==='bahrein-podio-2027');if(podium)for(const n of [37,38,39])if(!podium.blocks.some(b=>b.image===pic(n)))podium.blocks.push({type:'image',image:pic(n),caption:'Cerimônia de premiação · Bahrein 2027'});
-// Chronological archive; editorial selection on the homepage is independent.
-editorialArticles.sort((a,b)=>String(b.date).localeCompare(String(a.date)));
-// Tag only known subjects of track photographs.
-const trackTags={3:['Fernando Alonso'],4:['Robert de Haan'],5:['Larry ten Voorde'],6:['Harry King'],8:['Larry ten Voorde'],9:['Larry ten Voorde'],10:['Carlos Prestes'],11:['Carlos Prestes'],12:['Ye Yifei'],13:['Harry King'],14:['Fernando Alonso'],17:['Carlos Prestes'],18:['Carlos Prestes'],19:['Robert de Haan','Carlos Prestes'],21:['Carlos Prestes','Sebastian Vettel'],23:['Harry King'],25:['Fernando Alonso'],26:['Rubens Barrichello'],27:['Robert de Haan','Harry King'],29:['Carlos Prestes']};
-for(const p of photoCatalog){let n=Number(p.url?.match(/BAH_(\d+)/)?.[1]);if(trackTags[n]){p.drivers=trackTags[n];let ts=[...new Set(p.drivers.map(name=>roster.find(d=>d.name===name)?.team).filter(Boolean))];if(ts.length===1)p.team=ts[0];}}
-const trackPhotos=()=>photoCatalog.filter(p=>{let n=Number(p.url?.match(/BAH_(\d+)/)?.[1]);return ((p.gp===2||p.gp===3)&&p.drivers?.length>0&&!/entrevista|podio|coletiva|parque-fechado|incidente/.test(p.id))||(n>=3&&n<=29&&n!==15&&n!==16&&n!==7&&n!==22)});
-const teamPhotos=t=>trackPhotos().filter(p=>p.team===t||p.drivers?.some(n=>roster.find(d=>d.name===n)?.team===t));
 const profilePhoto=(el,url,label)=>{if(!el||!url)return;let box=document.createElement('div');box.className='pws-profile-photo';let im=document.createElement('img');im.src=url;im.alt=label;box.append(im);el.replaceWith(box)};
-const dp=driverProfile;driverProfile=function(d){dp(d);let b=driverBios[d.name];profilePhoto(ev.querySelector('#driver-bio .pws-editorial-photo, #driver-bio .driver-bio-art'),b?.photo,d.name+' · Biografia');let items=trackPhotos().filter(p=>p.drivers?.includes(d.name));let block=[...ev.querySelectorAll('.driver-block')].find(x=>x.querySelector('h2')?.textContent==='Galeria fotográfica');if(block&&items.length){let grid=document.createElement('div');grid.className='pws-profile-gallery';grid.innerHTML=items.map((p,i)=>`<button type="button" data-pws-photo="${i}" aria-label="Ampliar ${resEsc(p.title)}"><img src="${photoUrl(p)}" alt="${resEsc(p.title)}" loading="lazy"></button>`).join('');block.querySelector('.blackbox')?.before(grid);grid.querySelectorAll('button').forEach((b,i)=>b.onclick=()=>lightOpen(items,i));}};
-const tp=teamProfile;teamProfile=function(t){tp(t);let items=teamPhotos(t);profilePhoto(ev.querySelector('#team-info .pws-editorial-photo, #team-info .team-profile-art'),items.length?photoUrl(items[0]):teamCarAssets[t],t+' · Porsche 911 GT3 Cup');};
-events[0][6]=pic(16);
+const dp=driverProfile;driverProfile=function(d){dp(d);profilePhoto(ev.querySelector('#driver-bio .pws-editorial-photo, #driver-bio .driver-bio-art'),driverBios[d.name]?.photo,d.name+' · Biografia');};
+const tp=teamProfile;teamProfile=function(t){tp(t);profilePhoto(ev.querySelector('#team-info .pws-editorial-photo, #team-info .team-profile-art'),teamCarAssets[t],t+' · Porsche 911 GT3 Cup');};
 const origRoute=route;
 function driverCell(d){return `<a class="pws-table-link" href="${driverLink(d)}">${tableDriverPic(d)}<span>${resEsc(d.name)}</span></a>`}
 function teamCell(t){return `<a class="pws-table-link" href="${teamLink(t)}">${mark(t)}<span>${resEsc(t)}</span></a>`}
