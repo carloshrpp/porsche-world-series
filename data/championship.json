@@ -1,6 +1,6 @@
 {
   "season": 2027,
-  "revision": 7,
+  "revision": 8,
   "results": {
     "1": {
       "tl1": {
@@ -3468,87 +3468,1181 @@
         ],
         "status": "Concluído"
       }
+    },
+    "4": {
+      "tl1": {
+        "status": "Concluído",
+        "rows": [
+          {
+            "pos": 1,
+            "driver": "Larry ten Voorde",
+            "no": "25",
+            "team": "Manthey Racing",
+            "time": "2:28.416",
+            "gap": "—",
+            "laps": "—"
+          },
+          {
+            "pos": 2,
+            "driver": "Harry King",
+            "no": "19",
+            "team": "AO Racing",
+            "time": "2:28.503",
+            "gap": "+0.087",
+            "laps": "—"
+          },
+          {
+            "pos": 3,
+            "driver": "Laurin Heinrich",
+            "no": "77",
+            "team": "AO Racing",
+            "time": "2:28.570",
+            "gap": "+0.154",
+            "laps": "—"
+          },
+          {
+            "pos": 4,
+            "driver": "Fernando Alonso",
+            "no": "14",
+            "team": "Porsche Penske Motorsport",
+            "time": "2:28.634",
+            "gap": "+0.218",
+            "laps": "—"
+          },
+          {
+            "pos": 5,
+            "driver": "Bastian Buus",
+            "no": "33",
+            "team": "Origine Motorsport",
+            "time": "2:28.721",
+            "gap": "+0.305",
+            "laps": "—"
+          },
+          {
+            "pos": 6,
+            "driver": "Robert de Haan",
+            "no": "2",
+            "team": "Manthey Racing",
+            "time": "2:28.798",
+            "gap": "+0.382",
+            "laps": "—"
+          },
+          {
+            "pos": 7,
+            "driver": "Sebastian Vettel",
+            "no": "5",
+            "team": "Porsche Penske Motorsport",
+            "time": "2:28.883",
+            "gap": "+0.467",
+            "laps": "—"
+          },
+          {
+            "pos": 8,
+            "driver": "Alessandro Ghiretti",
+            "no": "12",
+            "team": "Absolute Racing",
+            "time": "2:28.947",
+            "gap": "+0.531",
+            "laps": "—"
+          },
+          {
+            "pos": 9,
+            "driver": "Sven Müller",
+            "no": "54",
+            "team": "Falken Motorsports",
+            "time": "2:29.065",
+            "gap": "+0.649",
+            "laps": "—"
+          },
+          {
+            "pos": 10,
+            "driver": "Carlos Prestes",
+            "no": "9",
+            "team": "RS1 (Rennsport One)",
+            "time": "2:29.134",
+            "gap": "+0.718",
+            "laps": "—"
+          },
+          {
+            "pos": 11,
+            "driver": "Ye Yifei",
+            "no": "38",
+            "team": "Origine Motorsport",
+            "time": "2:29.242",
+            "gap": "+0.826",
+            "laps": "—"
+          },
+          {
+            "pos": 12,
+            "driver": "Klaus Bachler",
+            "no": "44",
+            "team": "Falken Motorsports",
+            "time": "2:29.330",
+            "gap": "+0.914",
+            "laps": "—"
+          },
+          {
+            "pos": 13,
+            "driver": "Marvin Klein",
+            "no": "74",
+            "team": "Schumacher CLRT",
+            "time": "2:29.473",
+            "gap": "+1.057",
+            "laps": "—"
+          },
+          {
+            "pos": 14,
+            "driver": "Dorian Boccolacci",
+            "no": "98",
+            "team": "Schumacher CLRT",
+            "time": "2:29.599",
+            "gap": "+1.183",
+            "laps": "—"
+          },
+          {
+            "pos": 15,
+            "driver": "Simone Iaquinta",
+            "no": "88",
+            "team": "Dinamic GT",
+            "time": "2:29.713",
+            "gap": "+1.297",
+            "laps": "—"
+          },
+          {
+            "pos": 16,
+            "driver": "Rubens Barrichello",
+            "no": "11",
+            "team": "RS1 (Rennsport One)",
+            "time": "2:29.824",
+            "gap": "+1.408",
+            "laps": "—"
+          },
+          {
+            "pos": 17,
+            "driver": "Gianmarco Quaresmini",
+            "no": "32",
+            "team": "Absolute Racing",
+            "time": "2:29.935",
+            "gap": "+1.519",
+            "laps": "—"
+          },
+          {
+            "pos": 18,
+            "driver": "Marco Giltrap",
+            "no": "66",
+            "team": "Dinamic GT",
+            "time": "2:30.088",
+            "gap": "+1.672",
+            "laps": "—"
+          },
+          {
+            "pos": 19,
+            "driver": "Tom Sargent",
+            "no": "16",
+            "team": "Wright Motorsports",
+            "time": "2:30.599",
+            "gap": "+2.183",
+            "laps": "—"
+          },
+          {
+            "pos": 20,
+            "driver": "Adam Adelson",
+            "no": "20",
+            "team": "Wright Motorsports",
+            "time": "2:31.162",
+            "gap": "+2.746",
+            "laps": "—"
+          }
+        ]
+      },
+      "tl2": {
+        "status": "Concluído",
+        "rows": [
+          {
+            "pos": 1,
+            "driver": "Laurin Heinrich",
+            "no": "77",
+            "team": "AO Racing",
+            "time": "2:27.914",
+            "gap": "—",
+            "laps": "—"
+          },
+          {
+            "pos": 2,
+            "driver": "Bastian Buus",
+            "no": "33",
+            "team": "Origine Motorsport",
+            "time": "2:27.996",
+            "gap": "+0.082",
+            "laps": "—"
+          },
+          {
+            "pos": 3,
+            "driver": "Harry King",
+            "no": "19",
+            "team": "AO Racing",
+            "time": "2:28.105",
+            "gap": "+0.191",
+            "laps": "—"
+          },
+          {
+            "pos": 4,
+            "driver": "Larry ten Voorde",
+            "no": "25",
+            "team": "Manthey Racing",
+            "time": "2:28.178",
+            "gap": "+0.264",
+            "laps": "—"
+          },
+          {
+            "pos": 5,
+            "driver": "Fernando Alonso",
+            "no": "14",
+            "team": "Porsche Penske Motorsport",
+            "time": "2:28.242",
+            "gap": "+0.328",
+            "laps": "—"
+          },
+          {
+            "pos": 6,
+            "driver": "Carlos Prestes",
+            "no": "9",
+            "team": "RS1 (Rennsport One)",
+            "time": "2:28.331",
+            "gap": "+0.417",
+            "laps": "—"
+          },
+          {
+            "pos": 7,
+            "driver": "Robert de Haan",
+            "no": "2",
+            "team": "Manthey Racing",
+            "time": "2:28.403",
+            "gap": "+0.489",
+            "laps": "—"
+          },
+          {
+            "pos": 8,
+            "driver": "Sebastian Vettel",
+            "no": "5",
+            "team": "Porsche Penske Motorsport",
+            "time": "2:28.475",
+            "gap": "+0.561",
+            "laps": "—"
+          },
+          {
+            "pos": 9,
+            "driver": "Alessandro Ghiretti",
+            "no": "12",
+            "team": "Absolute Racing",
+            "time": "2:28.538",
+            "gap": "+0.624",
+            "laps": "—"
+          },
+          {
+            "pos": 10,
+            "driver": "Sven Müller",
+            "no": "54",
+            "team": "Falken Motorsports",
+            "time": "2:28.652",
+            "gap": "+0.738",
+            "laps": "—"
+          },
+          {
+            "pos": 11,
+            "driver": "Klaus Bachler",
+            "no": "44",
+            "team": "Falken Motorsports",
+            "time": "2:28.765",
+            "gap": "+0.851",
+            "laps": "—"
+          },
+          {
+            "pos": 12,
+            "driver": "Ye Yifei",
+            "no": "38",
+            "team": "Origine Motorsport",
+            "time": "2:28.861",
+            "gap": "+0.947",
+            "laps": "—"
+          },
+          {
+            "pos": 13,
+            "driver": "Simone Iaquinta",
+            "no": "88",
+            "team": "Dinamic GT",
+            "time": "2:29.042",
+            "gap": "+1.128",
+            "laps": "—"
+          },
+          {
+            "pos": 14,
+            "driver": "Marvin Klein",
+            "no": "74",
+            "team": "Schumacher CLRT",
+            "time": "2:29.163",
+            "gap": "+1.249",
+            "laps": "—"
+          },
+          {
+            "pos": 15,
+            "driver": "Gianmarco Quaresmini",
+            "no": "32",
+            "team": "Absolute Racing",
+            "time": "2:29.301",
+            "gap": "+1.387",
+            "laps": "—"
+          },
+          {
+            "pos": 16,
+            "driver": "Rubens Barrichello",
+            "no": "11",
+            "team": "RS1 (Rennsport One)",
+            "time": "2:29.410",
+            "gap": "+1.496",
+            "laps": "—"
+          },
+          {
+            "pos": 17,
+            "driver": "Marco Giltrap",
+            "no": "66",
+            "team": "Dinamic GT",
+            "time": "2:29.497",
+            "gap": "+1.583",
+            "laps": "—"
+          },
+          {
+            "pos": 18,
+            "driver": "Dorian Boccolacci",
+            "no": "98",
+            "team": "Schumacher CLRT",
+            "time": "2:29.605",
+            "gap": "+1.691",
+            "laps": "—"
+          },
+          {
+            "pos": 19,
+            "driver": "Tom Sargent",
+            "no": "16",
+            "team": "Wright Motorsports",
+            "time": "2:30.128",
+            "gap": "+2.214",
+            "laps": "—"
+          },
+          {
+            "pos": 20,
+            "driver": "Adam Adelson",
+            "no": "20",
+            "team": "Wright Motorsports",
+            "time": "2:30.745",
+            "gap": "+2.831",
+            "laps": "—"
+          }
+        ]
+      },
+      "classificacao": {
+        "status": "Concluído",
+        "rows": [
+          {
+            "pos": 1,
+            "driver": "Laurin Heinrich",
+            "no": "77",
+            "team": "AO Racing",
+            "time": "2:27.699",
+            "gap": "—",
+            "laps": 5
+          },
+          {
+            "pos": 2,
+            "driver": "Bastian Buus",
+            "no": "33",
+            "team": "Origine Motorsport",
+            "time": "2:27.708",
+            "gap": "+0.009",
+            "laps": 6
+          },
+          {
+            "pos": 3,
+            "driver": "Carlos Prestes",
+            "no": "9",
+            "team": "RS1 (Rennsport One)",
+            "time": "2:27.884",
+            "gap": "+0.185",
+            "laps": 4
+          },
+          {
+            "pos": 4,
+            "driver": "Harry King",
+            "no": "19",
+            "team": "AO Racing",
+            "time": "2:28.178",
+            "gap": "+0.479",
+            "laps": 6
+          },
+          {
+            "pos": 5,
+            "driver": "Fernando Alonso",
+            "no": "14",
+            "team": "Porsche Penske Motorsport",
+            "time": "2:28.441",
+            "gap": "+0.742",
+            "laps": 5
+          },
+          {
+            "pos": 6,
+            "driver": "Robert de Haan",
+            "no": "2",
+            "team": "Manthey Racing",
+            "time": "2:28.501",
+            "gap": "+0.802",
+            "laps": 5
+          },
+          {
+            "pos": 7,
+            "driver": "Larry ten Voorde",
+            "no": "25",
+            "team": "Manthey Racing",
+            "time": "2:28.523",
+            "gap": "+0.824",
+            "laps": 6
+          },
+          {
+            "pos": 8,
+            "driver": "Alessandro Ghiretti",
+            "no": "12",
+            "team": "Absolute Racing",
+            "time": "2:28.643",
+            "gap": "+0.944",
+            "laps": 6
+          },
+          {
+            "pos": 9,
+            "driver": "Sven Müller",
+            "no": "54",
+            "team": "Falken Motorsports",
+            "time": "2:28.938",
+            "gap": "+1.239",
+            "laps": 4
+          },
+          {
+            "pos": 10,
+            "driver": "Sebastian Vettel",
+            "no": "5",
+            "team": "Porsche Penske Motorsport",
+            "time": "2:29.002",
+            "gap": "+1.303",
+            "laps": 6
+          },
+          {
+            "pos": 11,
+            "driver": "Ye Yifei",
+            "no": "38",
+            "team": "Origine Motorsport",
+            "time": "2:29.322",
+            "gap": "+1.623",
+            "laps": 6
+          },
+          {
+            "pos": 12,
+            "driver": "Simone Iaquinta",
+            "no": "88",
+            "team": "Dinamic GT",
+            "time": "2:29.499",
+            "gap": "+1.800",
+            "laps": 4
+          },
+          {
+            "pos": 13,
+            "driver": "Klaus Bachler",
+            "no": "44",
+            "team": "Falken Motorsports",
+            "time": "2:29.566",
+            "gap": "+1.867",
+            "laps": 5
+          },
+          {
+            "pos": 14,
+            "driver": "Marvin Klein",
+            "no": "74",
+            "team": "Schumacher CLRT",
+            "time": "2:29.816",
+            "gap": "+2.117",
+            "laps": 5
+          },
+          {
+            "pos": 15,
+            "driver": "Rubens Barrichello",
+            "no": "11",
+            "team": "RS1 (Rennsport One)",
+            "time": "2:29.860",
+            "gap": "+2.161",
+            "laps": 5
+          },
+          {
+            "pos": 16,
+            "driver": "Gianmarco Quaresmini",
+            "no": "32",
+            "team": "Absolute Racing",
+            "time": "2:29.865",
+            "gap": "+2.166",
+            "laps": 5
+          },
+          {
+            "pos": 17,
+            "driver": "Marco Giltrap",
+            "no": "66",
+            "team": "Dinamic GT",
+            "time": "2:29.931",
+            "gap": "+2.232",
+            "laps": 5
+          },
+          {
+            "pos": 18,
+            "driver": "Dorian Boccolacci",
+            "no": "98",
+            "team": "Schumacher CLRT",
+            "time": "2:30.881",
+            "gap": "+3.182",
+            "laps": 4
+          },
+          {
+            "pos": 19,
+            "driver": "Tom Sargent",
+            "no": "16",
+            "team": "Wright Motorsports",
+            "time": "2:31.140",
+            "gap": "+3.441",
+            "laps": 5
+          },
+          {
+            "pos": 20,
+            "driver": "Adam Adelson",
+            "no": "20",
+            "team": "Wright Motorsports",
+            "time": "2:32.642",
+            "gap": "+4.943",
+            "laps": 4
+          }
+        ]
+      },
+      "grid": {
+        "status": "Concluído",
+        "rows": [
+          {
+            "pos": 1,
+            "driver": "Laurin Heinrich",
+            "no": "77",
+            "team": "AO Racing",
+            "time": "2:27.699",
+            "gap": "—",
+            "laps": 5
+          },
+          {
+            "pos": 2,
+            "driver": "Carlos Prestes",
+            "no": "9",
+            "team": "RS1 (Rennsport One)",
+            "time": "2:27.884",
+            "gap": "+0.185",
+            "laps": 4
+          },
+          {
+            "pos": 3,
+            "driver": "Harry King",
+            "no": "19",
+            "team": "AO Racing",
+            "time": "2:28.178",
+            "gap": "+0.479",
+            "laps": 6
+          },
+          {
+            "pos": 4,
+            "driver": "Fernando Alonso",
+            "no": "14",
+            "team": "Porsche Penske Motorsport",
+            "time": "2:28.441",
+            "gap": "+0.742",
+            "laps": 5
+          },
+          {
+            "pos": 5,
+            "driver": "Bastian Buus",
+            "no": "33",
+            "team": "Origine Motorsport",
+            "time": "2:27.708",
+            "gap": "+0.009",
+            "laps": 6
+          },
+          {
+            "pos": 6,
+            "driver": "Robert de Haan",
+            "no": "2",
+            "team": "Manthey Racing",
+            "time": "2:28.501",
+            "gap": "+0.802",
+            "laps": 5
+          },
+          {
+            "pos": 7,
+            "driver": "Larry ten Voorde",
+            "no": "25",
+            "team": "Manthey Racing",
+            "time": "2:28.523",
+            "gap": "+0.824",
+            "laps": 6
+          },
+          {
+            "pos": 8,
+            "driver": "Alessandro Ghiretti",
+            "no": "12",
+            "team": "Absolute Racing",
+            "time": "2:28.643",
+            "gap": "+0.944",
+            "laps": 6
+          },
+          {
+            "pos": 9,
+            "driver": "Sebastian Vettel",
+            "no": "5",
+            "team": "Porsche Penske Motorsport",
+            "time": "2:29.002",
+            "gap": "+1.303",
+            "laps": 6
+          },
+          {
+            "pos": 10,
+            "driver": "Simone Iaquinta",
+            "no": "88",
+            "team": "Dinamic GT",
+            "time": "2:29.499",
+            "gap": "+1.800",
+            "laps": 4
+          },
+          {
+            "pos": 11,
+            "driver": "Klaus Bachler",
+            "no": "44",
+            "team": "Falken Motorsports",
+            "time": "2:29.566",
+            "gap": "+1.867",
+            "laps": 5
+          },
+          {
+            "pos": 12,
+            "driver": "Sven Müller",
+            "no": "54",
+            "team": "Falken Motorsports",
+            "time": "2:28.938",
+            "gap": "+1.239",
+            "laps": 4
+          },
+          {
+            "pos": 13,
+            "driver": "Marvin Klein",
+            "no": "74",
+            "team": "Schumacher CLRT",
+            "time": "2:29.816",
+            "gap": "+2.117",
+            "laps": 5
+          },
+          {
+            "pos": 14,
+            "driver": "Ye Yifei",
+            "no": "38",
+            "team": "Origine Motorsport",
+            "time": "2:29.322",
+            "gap": "+1.623",
+            "laps": 6
+          },
+          {
+            "pos": 15,
+            "driver": "Rubens Barrichello",
+            "no": "11",
+            "team": "RS1 (Rennsport One)",
+            "time": "2:29.860",
+            "gap": "+2.161",
+            "laps": 5
+          },
+          {
+            "pos": 16,
+            "driver": "Gianmarco Quaresmini",
+            "no": "32",
+            "team": "Absolute Racing",
+            "time": "2:29.865",
+            "gap": "+2.166",
+            "laps": 5
+          },
+          {
+            "pos": 17,
+            "driver": "Marco Giltrap",
+            "no": "66",
+            "team": "Dinamic GT",
+            "time": "2:29.931",
+            "gap": "+2.232",
+            "laps": 5
+          },
+          {
+            "pos": 18,
+            "driver": "Dorian Boccolacci",
+            "no": "98",
+            "team": "Schumacher CLRT",
+            "time": "2:30.881",
+            "gap": "+3.182",
+            "laps": 4
+          },
+          {
+            "pos": 19,
+            "driver": "Tom Sargent",
+            "no": "16",
+            "team": "Wright Motorsports",
+            "time": "2:31.140",
+            "gap": "+3.441",
+            "laps": 5
+          },
+          {
+            "pos": 20,
+            "driver": "Adam Adelson",
+            "no": "20",
+            "team": "Wright Motorsports",
+            "time": "2:32.642",
+            "gap": "+4.943",
+            "laps": 4
+          }
+        ]
+      },
+      "corrida": {
+        "status": "Homologado",
+        "rows": [
+          {
+            "pos": 1,
+            "driver": "Carlos Prestes",
+            "no": "9",
+            "team": "RS1 (Rennsport One)",
+            "laps": 15,
+            "time": "37:09.317",
+            "gap": "—",
+            "best": "2:27.380",
+            "points": 25,
+            "penalty": "—"
+          },
+          {
+            "pos": 2,
+            "driver": "Laurin Heinrich",
+            "no": "77",
+            "team": "AO Racing",
+            "laps": 15,
+            "time": "37:17.973",
+            "gap": "+8.656",
+            "best": "2:28.129",
+            "points": 18,
+            "penalty": "—"
+          },
+          {
+            "pos": 3,
+            "driver": "Harry King",
+            "no": "19",
+            "team": "AO Racing",
+            "laps": 15,
+            "time": "37:21.280",
+            "gap": "+11.963",
+            "best": "2:28.132",
+            "points": 15,
+            "penalty": "—"
+          },
+          {
+            "pos": 4,
+            "driver": "Fernando Alonso",
+            "no": "14",
+            "team": "Porsche Penske Motorsport",
+            "laps": 15,
+            "time": "37:21.832",
+            "gap": "+12.515",
+            "best": "2:28.279",
+            "points": 12,
+            "penalty": "—"
+          },
+          {
+            "pos": 5,
+            "driver": "Bastian Buus",
+            "no": "33",
+            "team": "Origine Motorsport",
+            "laps": 15,
+            "time": "37:23.137",
+            "gap": "+13.820",
+            "best": "2:28.394",
+            "points": 10,
+            "penalty": "—"
+          },
+          {
+            "pos": 6,
+            "driver": "Robert de Haan",
+            "no": "2",
+            "team": "Manthey Racing",
+            "laps": 15,
+            "time": "37:23.703",
+            "gap": "+14.386",
+            "best": "2:28.478",
+            "points": 8,
+            "penalty": "—"
+          },
+          {
+            "pos": 7,
+            "driver": "Larry ten Voorde",
+            "no": "25",
+            "team": "Manthey Racing",
+            "laps": 15,
+            "time": "37:24.733",
+            "gap": "+15.416",
+            "best": "2:28.360",
+            "points": 6,
+            "penalty": "—"
+          },
+          {
+            "pos": 8,
+            "driver": "Sebastian Vettel",
+            "no": "5",
+            "team": "Porsche Penske Motorsport",
+            "laps": 15,
+            "time": "37:25.314",
+            "gap": "+15.997",
+            "best": "2:28.429",
+            "points": 4,
+            "penalty": "—"
+          },
+          {
+            "pos": 9,
+            "driver": "Alessandro Ghiretti",
+            "no": "12",
+            "team": "Absolute Racing",
+            "laps": 15,
+            "time": "37:27.330",
+            "gap": "+18.013",
+            "best": "2:28.135",
+            "points": 2,
+            "penalty": "—"
+          },
+          {
+            "pos": 10,
+            "driver": "Klaus Bachler",
+            "no": "44",
+            "team": "Falken Motorsports",
+            "laps": 15,
+            "time": "37:38.109",
+            "gap": "+28.792",
+            "best": "2:28.569",
+            "points": 1,
+            "penalty": "—"
+          },
+          {
+            "pos": 11,
+            "driver": "Simone Iaquinta",
+            "no": "88",
+            "team": "Dinamic GT",
+            "laps": 15,
+            "time": "37:48.564",
+            "gap": "+39.247",
+            "best": "2:29.593",
+            "points": 0,
+            "penalty": "—"
+          },
+          {
+            "pos": 12,
+            "driver": "Sven Müller",
+            "no": "54",
+            "team": "Falken Motorsports",
+            "laps": 15,
+            "time": "37:49.192",
+            "gap": "+39.875",
+            "best": "2:29.738",
+            "points": 0,
+            "penalty": "—"
+          },
+          {
+            "pos": 13,
+            "driver": "Marvin Klein",
+            "no": "74",
+            "team": "Schumacher CLRT",
+            "laps": 15,
+            "time": "37:50.799",
+            "gap": "+41.482",
+            "best": "2:29.978",
+            "points": 0,
+            "penalty": "—"
+          },
+          {
+            "pos": 14,
+            "driver": "Marco Giltrap",
+            "no": "66",
+            "team": "Dinamic GT",
+            "laps": 15,
+            "time": "37:58.352",
+            "gap": "+49.035",
+            "best": "2:29.978",
+            "points": 0,
+            "penalty": "—"
+          },
+          {
+            "pos": 15,
+            "driver": "Dorian Boccolacci",
+            "no": "98",
+            "team": "Schumacher CLRT",
+            "laps": 15,
+            "time": "37:58.853",
+            "gap": "+49.536",
+            "best": "2:30.268",
+            "points": 0,
+            "penalty": "—"
+          },
+          {
+            "pos": 16,
+            "driver": "Ye Yifei",
+            "no": "38",
+            "team": "Origine Motorsport",
+            "laps": 15,
+            "time": "37:59.432",
+            "gap": "+50.115",
+            "best": "2:29.946",
+            "points": 0,
+            "penalty": "—"
+          },
+          {
+            "pos": 17,
+            "driver": "Gianmarco Quaresmini",
+            "no": "32",
+            "team": "Absolute Racing",
+            "laps": 15,
+            "time": "38:00.469",
+            "gap": "+51.152",
+            "best": "2:29.673",
+            "points": 0,
+            "penalty": "—"
+          },
+          {
+            "pos": 18,
+            "driver": "Rubens Barrichello",
+            "no": "11",
+            "team": "RS1 (Rennsport One)",
+            "laps": 15,
+            "time": "38:00.796",
+            "gap": "+51.479",
+            "best": "2:30.281",
+            "points": 0,
+            "penalty": "—"
+          },
+          {
+            "pos": 19,
+            "driver": "Adam Adelson",
+            "no": "20",
+            "team": "Wright Motorsports",
+            "laps": 15,
+            "time": "38:03.319",
+            "gap": "+54.002",
+            "best": "2:30.278",
+            "points": 0,
+            "penalty": "—"
+          },
+          {
+            "pos": 20,
+            "driver": "Tom Sargent",
+            "no": "16",
+            "team": "Wright Motorsports",
+            "laps": 15,
+            "time": "38:04.646",
+            "gap": "+55.329",
+            "best": "2:30.433",
+            "points": 0,
+            "penalty": "—"
+          }
+        ]
+      },
+      "voltas-rapidas": {
+        "status": "Concluído",
+        "rows": [
+          {
+            "pos": 1,
+            "driver": "Carlos Prestes",
+            "no": "9",
+            "team": "RS1 (Rennsport One)",
+            "lap": 11,
+            "time": "2:27.380",
+            "gap": "—"
+          },
+          {
+            "pos": 2,
+            "driver": "Laurin Heinrich",
+            "no": "77",
+            "team": "AO Racing",
+            "lap": 5,
+            "time": "2:28.129",
+            "gap": "+0.749"
+          },
+          {
+            "pos": 3,
+            "driver": "Harry King",
+            "no": "19",
+            "team": "AO Racing",
+            "lap": 9,
+            "time": "2:28.132",
+            "gap": "+0.752"
+          },
+          {
+            "pos": 4,
+            "driver": "Alessandro Ghiretti",
+            "no": "12",
+            "team": "Absolute Racing",
+            "lap": 10,
+            "time": "2:28.135",
+            "gap": "+0.755"
+          },
+          {
+            "pos": 5,
+            "driver": "Fernando Alonso",
+            "no": "14",
+            "team": "Porsche Penske Motorsport",
+            "lap": 11,
+            "time": "2:28.279",
+            "gap": "+0.899"
+          },
+          {
+            "pos": 6,
+            "driver": "Larry ten Voorde",
+            "no": "25",
+            "team": "Manthey Racing",
+            "lap": 10,
+            "time": "2:28.360",
+            "gap": "+0.980"
+          },
+          {
+            "pos": 7,
+            "driver": "Bastian Buus",
+            "no": "33",
+            "team": "Origine Motorsport",
+            "lap": 9,
+            "time": "2:28.394",
+            "gap": "+1.014"
+          },
+          {
+            "pos": 8,
+            "driver": "Sebastian Vettel",
+            "no": "5",
+            "team": "Porsche Penske Motorsport",
+            "lap": 11,
+            "time": "2:28.429",
+            "gap": "+1.049"
+          },
+          {
+            "pos": 9,
+            "driver": "Robert de Haan",
+            "no": "2",
+            "team": "Manthey Racing",
+            "lap": 11,
+            "time": "2:28.478",
+            "gap": "+1.098"
+          },
+          {
+            "pos": 10,
+            "driver": "Klaus Bachler",
+            "no": "44",
+            "team": "Falken Motorsports",
+            "lap": 15,
+            "time": "2:28.569",
+            "gap": "+1.189"
+          },
+          {
+            "pos": 11,
+            "driver": "Simone Iaquinta",
+            "no": "88",
+            "team": "Dinamic GT",
+            "lap": 11,
+            "time": "2:29.593",
+            "gap": "+2.213"
+          },
+          {
+            "pos": 12,
+            "driver": "Gianmarco Quaresmini",
+            "no": "32",
+            "team": "Absolute Racing",
+            "lap": 9,
+            "time": "2:29.673",
+            "gap": "+2.293"
+          },
+          {
+            "pos": 13,
+            "driver": "Sven Müller",
+            "no": "54",
+            "team": "Falken Motorsports",
+            "lap": 15,
+            "time": "2:29.738",
+            "gap": "+2.358"
+          },
+          {
+            "pos": 14,
+            "driver": "Ye Yifei",
+            "no": "38",
+            "team": "Origine Motorsport",
+            "lap": 7,
+            "time": "2:29.946",
+            "gap": "+2.566"
+          },
+          {
+            "pos": 15,
+            "driver": "Marvin Klein",
+            "no": "74",
+            "team": "Schumacher CLRT",
+            "lap": 3,
+            "time": "2:29.978",
+            "gap": "+2.598"
+          },
+          {
+            "pos": 16,
+            "driver": "Marco Giltrap",
+            "no": "66",
+            "team": "Dinamic GT",
+            "lap": 7,
+            "time": "2:29.978",
+            "gap": "+2.598"
+          },
+          {
+            "pos": 17,
+            "driver": "Dorian Boccolacci",
+            "no": "98",
+            "team": "Schumacher CLRT",
+            "lap": 7,
+            "time": "2:30.268",
+            "gap": "+2.888"
+          },
+          {
+            "pos": 18,
+            "driver": "Adam Adelson",
+            "no": "20",
+            "team": "Wright Motorsports",
+            "lap": 10,
+            "time": "2:30.278",
+            "gap": "+2.898"
+          },
+          {
+            "pos": 19,
+            "driver": "Rubens Barrichello",
+            "no": "11",
+            "team": "RS1 (Rennsport One)",
+            "lap": 10,
+            "time": "2:30.281",
+            "gap": "+2.901"
+          },
+          {
+            "pos": 20,
+            "driver": "Tom Sargent",
+            "no": "16",
+            "team": "Wright Motorsports",
+            "lap": 10,
+            "time": "2:30.433",
+            "gap": "+3.053"
+          }
+        ]
+      }
     }
   },
   "gallery": [
-    {
-      "id": "bah-2027-001",
-      "url": "assets/pws-2027/bahrein/BAH_001.webp",
-      "title": "Abertura do GP do Bahrein",
-      "gp": 1,
-      "album": "gp-1",
-      "drivers": [],
-      "team": "",
-      "preview": false
-    },
-    {
-      "id": "bah-2027-002",
-      "url": "assets/pws-2027/bahrein/BAH_002.webp",
-      "title": "Movimentação no pit lane",
-      "gp": 1,
-      "album": "gp-1",
-      "drivers": [],
-      "team": "",
-      "preview": false
-    },
-    {
-      "id": "bah-2027-003",
-      "url": "assets/pws-2027/bahrein/BAH_003.webp",
-      "title": "Fernando Alonso durante o TL1",
-      "gp": 1,
-      "album": "gp-1",
-      "drivers": [
-        "Fernando Alonso"
-      ],
-      "team": "Porsche Penske Motorsport",
-      "preview": false
-    },
-    {
-      "id": "bah-2027-004",
-      "url": "assets/pws-2027/bahrein/BAH_004.webp",
-      "title": "Robert de Haan durante o TL1",
-      "gp": 1,
-      "album": "gp-1",
-      "drivers": [
-        "Robert de Haan"
-      ],
-      "team": "Manthey Racing",
-      "preview": false
-    },
-    {
-      "id": "bah-2027-005",
-      "url": "assets/pws-2027/bahrein/BAH_005.webp",
-      "title": "Larry ten Voorde durante o TL2",
-      "gp": 1,
-      "album": "gp-1",
-      "drivers": [
-        "Larry ten Voorde"
-      ],
-      "team": "Manthey Racing",
-      "preview": false
-    },
-    {
-      "id": "bah-2027-006",
-      "url": "assets/pws-2027/bahrein/BAH_006.webp",
-      "title": "Harry King durante o TL2",
-      "gp": 1,
-      "album": "gp-1",
-      "drivers": [
-        "Harry King"
-      ],
-      "team": "AO Racing",
-      "preview": false
-    },
-    {
-      "id": "bah-2027-007",
-      "url": "assets/pws-2027/bahrein/BAH_007.webp",
-      "title": "Classificação sob os refletores",
-      "gp": 1,
-      "album": "gp-1",
-      "drivers": [],
-      "team": "",
-      "preview": false
-    },
     {
       "id": "bah-2027-008",
       "url": "assets/pws-2027/bahrein/BAH_008.webp",
@@ -3559,7 +4653,8 @@
         "Larry ten Voorde"
       ],
       "team": "Manthey Racing",
-      "preview": false
+      "preview": false,
+      "historical": false
     },
     {
       "id": "bah-2027-009",
@@ -3571,19 +4666,8 @@
         "Larry ten Voorde"
       ],
       "team": "Manthey Racing",
-      "preview": false
-    },
-    {
-      "id": "bah-2027-010",
-      "url": "assets/pws-2027/bahrein/BAH_010.webp",
-      "title": "Carlos Prestes durante a classificação",
-      "gp": 1,
-      "album": "gp-1",
-      "drivers": [
-        "Carlos Prestes"
-      ],
-      "team": "RS1 (Rennsport One)",
-      "preview": false
+      "preview": false,
+      "historical": false
     },
     {
       "id": "bah-2027-011",
@@ -3595,19 +4679,8 @@
         "Carlos Prestes"
       ],
       "team": "RS1 (Rennsport One)",
-      "preview": false
-    },
-    {
-      "id": "bah-2027-012",
-      "url": "assets/pws-2027/bahrein/BAH_012.webp",
-      "title": "Ye Yifei durante a classificação",
-      "gp": 1,
-      "album": "gp-1",
-      "drivers": [
-        "Ye Yifei"
-      ],
-      "team": "Origine Motorsport",
-      "preview": false
+      "preview": false,
+      "historical": false
     },
     {
       "id": "bah-2027-013",
@@ -3619,7 +4692,8 @@
         "Harry King"
       ],
       "team": "AO Racing",
-      "preview": false
+      "preview": false,
+      "historical": false
     },
     {
       "id": "bah-2027-014",
@@ -3631,7 +4705,8 @@
         "Fernando Alonso"
       ],
       "team": "Porsche Penske Motorsport",
-      "preview": false
+      "preview": false,
+      "historical": false
     },
     {
       "id": "bah-2027-015",
@@ -3641,17 +4716,8 @@
       "album": "gp-1",
       "drivers": [],
       "team": "",
-      "preview": false
-    },
-    {
-      "id": "bah-2027-016",
-      "url": "assets/pws-2027/bahrein/BAH_016.webp",
-      "title": "Pelotão na primeira sequência de curvas",
-      "gp": 1,
-      "album": "gp-1",
-      "drivers": [],
-      "team": "",
-      "preview": false
+      "preview": false,
+      "historical": true
     },
     {
       "id": "bah-2027-017",
@@ -3663,7 +4729,8 @@
         "Carlos Prestes"
       ],
       "team": "RS1 (Rennsport One)",
-      "preview": false
+      "preview": false,
+      "historical": false
     },
     {
       "id": "bah-2027-018",
@@ -3675,7 +4742,8 @@
         "Carlos Prestes"
       ],
       "team": "RS1 (Rennsport One)",
-      "preview": false
+      "preview": false,
+      "historical": false
     },
     {
       "id": "bah-2027-019",
@@ -3688,7 +4756,8 @@
         "Carlos Prestes"
       ],
       "team": "",
-      "preview": false
+      "preview": false,
+      "historical": false
     },
     {
       "id": "bah-2027-021",
@@ -3701,17 +4770,8 @@
         "Sebastian Vettel"
       ],
       "team": "",
-      "preview": false
-    },
-    {
-      "id": "bah-2027-022",
-      "url": "assets/pws-2027/bahrein/BAH_022.webp",
-      "title": "Disputa no grupo da frente",
-      "gp": 1,
-      "album": "gp-1",
-      "drivers": [],
-      "team": "",
-      "preview": false
+      "preview": false,
+      "historical": false
     },
     {
       "id": "bah-2027-023",
@@ -3723,7 +4783,8 @@
         "Harry King"
       ],
       "team": "AO Racing",
-      "preview": false
+      "preview": false,
+      "historical": false
     },
     {
       "id": "bah-2027-025",
@@ -3735,7 +4796,8 @@
         "Fernando Alonso"
       ],
       "team": "Porsche Penske Motorsport",
-      "preview": false
+      "preview": false,
+      "historical": false
     },
     {
       "id": "bah-2027-026",
@@ -3747,7 +4809,8 @@
         "Rubens Barrichello"
       ],
       "team": "RS1 (Rennsport One)",
-      "preview": false
+      "preview": false,
+      "historical": false
     },
     {
       "id": "bah-2027-027",
@@ -3760,83 +4823,8 @@
         "Harry King"
       ],
       "team": "",
-      "preview": false
-    },
-    {
-      "id": "bah-2027-029",
-      "url": "assets/pws-2027/bahrein/BAH_029.webp",
-      "title": "Chegada de Carlos Prestes",
-      "gp": 1,
-      "album": "gp-1",
-      "drivers": [
-        "Carlos Prestes"
-      ],
-      "team": "RS1 (Rennsport One)",
-      "preview": false
-    },
-    {
-      "id": "bah-2027-030",
-      "url": "assets/pws-2027/bahrein/BAH_030.webp",
-      "title": "Troféu da temporada inaugural",
-      "gp": 1,
-      "album": "gp-1",
-      "drivers": [],
-      "team": "",
-      "preview": false
-    },
-    {
-      "id": "bah-2027-031",
-      "url": "assets/pws-2027/bahrein/BAH_031.webp",
-      "title": "Garagens antes da estreia",
-      "gp": 1,
-      "album": "gp-1",
-      "drivers": [],
-      "team": "",
-      "preview": false
-    },
-    {
-      "id": "bah-2027-032",
-      "url": "assets/pws-2027/bahrein/BAH_032.webp",
-      "title": "Capacetes de Vettel, Alonso e Barrichello",
-      "gp": 1,
-      "album": "gp-1",
-      "drivers": [
-        "Sebastian Vettel",
-        "Fernando Alonso",
-        "Rubens Barrichello"
-      ],
-      "team": "",
-      "preview": false
-    },
-    {
-      "id": "bah-2027-033",
-      "url": "assets/pws-2027/bahrein/BAH_033.webp",
-      "title": "Sakhir ao pôr do sol",
-      "gp": 1,
-      "album": "gp-1",
-      "drivers": [],
-      "team": "",
-      "preview": false
-    },
-    {
-      "id": "bah-2027-034",
-      "url": "assets/pws-2027/bahrein/BAH_034.webp",
-      "title": "Arte do grid inaugural",
-      "gp": 1,
-      "album": "gp-1",
-      "drivers": [],
-      "team": "",
-      "preview": false
-    },
-    {
-      "id": "bah-2027-035",
-      "url": "assets/pws-2027/bahrein/BAH_035.webp",
-      "title": "Arte oficial da etapa",
-      "gp": 1,
-      "album": "gp-1",
-      "drivers": [],
-      "team": "",
-      "preview": false
+      "preview": false,
+      "historical": true
     },
     {
       "id": "bah-2027-036",
@@ -3850,7 +4838,8 @@
         "Sebastian Vettel"
       ],
       "team": "",
-      "preview": false
+      "preview": false,
+      "historical": true
     },
     {
       "id": "bah-2027-037",
@@ -3862,107 +4851,8 @@
         "Harry King"
       ],
       "team": "AO Racing",
-      "preview": false
-    },
-    {
-      "id": "bah-2027-038",
-      "url": "assets/pws-2027/bahrein/BAH_038.webp",
-      "title": "Celebração com champanhe",
-      "gp": 1,
-      "album": "gp-1",
-      "drivers": [
-        "Harry King",
-        "Larry ten Voorde",
-        "Sebastian Vettel"
-      ],
-      "team": "",
-      "preview": false
-    },
-    {
-      "id": "bah-2027-039",
-      "url": "assets/pws-2027/bahrein/BAH_039.webp",
-      "title": "Retrato alternativo do pódio",
-      "gp": 1,
-      "album": "gp-1",
-      "drivers": [
-        "Harry King",
-        "Larry ten Voorde",
-        "Sebastian Vettel"
-      ],
-      "team": "",
-      "preview": false
-    },
-    {
-      "id": "bah-2027-040",
-      "url": "assets/pws-2027/bahrein/BAH_040.webp",
-      "title": "Harry King na zona mista",
-      "gp": 1,
-      "album": "gp-1",
-      "drivers": [
-        "Harry King"
-      ],
-      "team": "AO Racing",
-      "preview": false
-    },
-    {
-      "id": "bah-2027-041",
-      "url": "assets/pws-2027/bahrein/BAH_041.webp",
-      "title": "Larry ten Voorde na zona mista",
-      "gp": 1,
-      "album": "gp-1",
-      "drivers": [
-        "Larry ten Voorde"
-      ],
-      "team": "Manthey Racing",
-      "preview": false
-    },
-    {
-      "id": "bah-2027-042",
-      "url": "assets/pws-2027/bahrein/BAH_042.webp",
-      "title": "Sebastian Vettel na zona mista",
-      "gp": 1,
-      "album": "gp-1",
-      "drivers": [
-        "Sebastian Vettel"
-      ],
-      "team": "Porsche Penske Motorsport",
-      "preview": false
-    },
-    {
-      "id": "bah-2027-043",
-      "url": "assets/pws-2027/bahrein/BAH_043.webp",
-      "title": "Robert de Haan na zona mista",
-      "gp": 1,
-      "album": "gp-1",
-      "drivers": [
-        "Robert de Haan"
-      ],
-      "team": "Manthey Racing",
-      "preview": false
-    },
-    {
-      "id": "bah-2027-044",
-      "url": "assets/pws-2027/bahrein/BAH_044.webp",
-      "title": "Rubens Barrichello na zona mista",
-      "gp": 1,
-      "album": "gp-1",
-      "drivers": [
-        "Rubens Barrichello"
-      ],
-      "team": "RS1 (Rennsport One)",
-      "preview": false
-    },
-    {
-      "id": "bah-2027-045",
-      "url": "assets/pws-2027/bahrein/BAH_045.webp",
-      "title": "Carlos Prestes na zona mista",
-      "gp": 1,
-      "album": "gp-1",
-      "drivers": [
-        "Carlos Prestes"
-      ],
-      "team": "RS1 (Rennsport One)",
-      "preview": false
+      "preview": false,
+      "historical": true
     },
     {
       "id": "bath-2027-adelson",
@@ -3977,7 +4867,8 @@
       "teams": [
         "Wright Motorsports"
       ],
-      "preview": false
+      "preview": false,
+      "historical": false
     },
     {
       "id": "bath-2027-penske",
@@ -3993,29 +4884,8 @@
       "teams": [
         "Porsche Penske Motorsport"
       ],
-      "preview": false
-    },
-    {
-      "id": "bath-2027-t1",
-      "url": "assets/pws-2027/bathurst/t1.webp",
-      "title": "Pelotão na primeira curva",
-      "gp": 2,
-      "album": "gp-2",
-      "drivers": [],
-      "team": "",
-      "teams": [],
-      "preview": false
-    },
-    {
-      "id": "bath-2027-manthey-ao",
-      "url": "assets/pws-2027/bathurst/manthey-ao.webp",
-      "title": "AO Racing e Manthey em disputa",
-      "gp": 2,
-      "album": "gp-2",
-      "drivers": [],
-      "team": "",
-      "teams": [],
-      "preview": false
+      "preview": false,
+      "historical": false
     },
     {
       "id": "bath-2027-buus",
@@ -4030,7 +4900,8 @@
       "teams": [
         "Origine Motorsport"
       ],
-      "preview": false
+      "preview": false,
+      "historical": false
     },
     {
       "id": "bath-2027-ghiretti",
@@ -4045,7 +4916,8 @@
       "teams": [
         "Absolute Racing"
       ],
-      "preview": false
+      "preview": false,
+      "historical": false
     },
     {
       "id": "bath-2027-heinrich",
@@ -4060,7 +4932,8 @@
       "teams": [
         "AO Racing"
       ],
-      "preview": false
+      "preview": false,
+      "historical": false
     },
     {
       "id": "bath-2027-klein",
@@ -4075,29 +4948,8 @@
       "teams": [
         "Schumacher CLRT"
       ],
-      "preview": false
-    },
-    {
-      "id": "bath-2027-largada-aerea",
-      "url": "assets/pws-2027/bathurst/largada-aerea.webp",
-      "title": "Vista aérea da reta principal",
-      "gp": 2,
-      "album": "gp-2",
-      "drivers": [],
-      "team": "",
-      "teams": [],
-      "preview": false
-    },
-    {
-      "id": "bath-2027-largada",
-      "url": "assets/pws-2027/bathurst/largada.webp",
-      "title": "Pelotão na reta de largada",
-      "gp": 2,
-      "album": "gp-2",
-      "drivers": [],
-      "team": "",
-      "teams": [],
-      "preview": false
+      "preview": false,
+      "historical": false
     },
     {
       "id": "bath-2027-chegada",
@@ -4112,59 +4964,8 @@
       "teams": [
         "AO Racing"
       ],
-      "preview": false
-    },
-    {
-      "id": "bath-2027-montanha",
-      "url": "assets/pws-2027/bathurst/montanha.webp",
-      "title": "Pelotão na subida de Mount Panorama",
-      "gp": 2,
-      "album": "gp-2",
-      "drivers": [],
-      "team": "",
-      "teams": [],
-      "preview": false
-    },
-    {
-      "id": "bath-2027-panorama",
-      "url": "assets/pws-2027/bathurst/panorama.webp",
-      "title": "Mount Panorama · Bathurst",
-      "gp": 2,
-      "album": "gp-2",
-      "drivers": [],
-      "team": "",
-      "teams": [],
-      "preview": false
-    },
-    {
-      "id": "bath-2027-prestes-2",
-      "url": "assets/pws-2027/bathurst/prestes-2.webp",
-      "title": "Carlos Prestes na descida",
-      "gp": 2,
-      "album": "gp-2",
-      "drivers": [
-        "Carlos Prestes"
-      ],
-      "team": "RS1 (Rennsport One)",
-      "teams": [
-        "RS1 (Rennsport One)"
-      ],
-      "preview": false
-    },
-    {
-      "id": "bath-2027-prestes",
-      "url": "assets/pws-2027/bathurst/prestes.webp",
-      "title": "Carlos Prestes na montanha",
-      "gp": 2,
-      "album": "gp-2",
-      "drivers": [
-        "Carlos Prestes"
-      ],
-      "team": "RS1 (Rennsport One)",
-      "teams": [
-        "RS1 (Rennsport One)"
-      ],
-      "preview": false
+      "preview": false,
+      "historical": true
     },
     {
       "id": "bath-2027-quaresmini-muller",
@@ -4181,7 +4982,8 @@
         "Absolute Racing",
         "Falken Motorsports"
       ],
-      "preview": false
+      "preview": false,
+      "historical": false
     },
     {
       "id": "bath-2027-ten-voorde",
@@ -4196,7 +4998,8 @@
       "teams": [
         "Manthey Racing"
       ],
-      "preview": false
+      "preview": false,
+      "historical": false
     },
     {
       "id": "bath-2027-ye",
@@ -4211,137 +5014,8 @@
       "teams": [
         "Origine Motorsport"
       ],
-      "preview": false
-    },
-    {
-      "id": "por-2027-aerea-1",
-      "url": "assets/pws-2027/portimao/aerea-1.webp",
-      "title": "Vista aérea do Autódromo Internacional do Algarve",
-      "gp": 3,
-      "album": "gp-3",
-      "drivers": [],
-      "team": "",
-      "teams": [],
-      "preview": false
-    },
-    {
-      "id": "por-2027-aerea-2",
-      "url": "assets/pws-2027/portimao/aerea-2.webp",
-      "title": "Panorama de Portimão",
-      "gp": 3,
-      "album": "gp-3",
-      "drivers": [],
-      "team": "",
-      "teams": [],
-      "preview": false
-    },
-    {
-      "id": "por-2027-largada",
-      "url": "assets/pws-2027/portimao/largada.webp",
-      "title": "Largada do GP de Portugal",
-      "gp": 3,
-      "album": "gp-3",
-      "drivers": [],
-      "team": "",
-      "teams": [],
-      "preview": false
-    },
-    {
-      "id": "por-2027-voorde-qualy",
-      "url": "assets/pws-2027/portimao/voorde-qualy.webp",
-      "title": "Larry ten Voorde na classificação",
-      "gp": 3,
-      "album": "gp-3",
-      "drivers": [
-        "Larry ten Voorde"
-      ],
-      "team": "Manthey Racing",
-      "teams": [
-        "Manthey Racing"
-      ],
-      "preview": false
-    },
-    {
-      "id": "por-2027-vettel-qualy",
-      "url": "assets/pws-2027/portimao/vettel-qualy.webp",
-      "title": "Sebastian Vettel na classificação",
-      "gp": 3,
-      "album": "gp-3",
-      "drivers": [
-        "Sebastian Vettel"
-      ],
-      "team": "Porsche Penske Motorsport",
-      "teams": [
-        "Porsche Penske Motorsport"
-      ],
-      "preview": false
-    },
-    {
-      "id": "por-2027-parque-fechado",
-      "url": "assets/pws-2027/portimao/parque-fechado.webp",
-      "title": "Três primeiros da classificação no parque fechado",
-      "gp": 3,
-      "album": "gp-3",
-      "drivers": [
-        "Larry ten Voorde",
-        "Harry King",
-        "Sebastian Vettel"
-      ],
-      "team": "",
-      "teams": [
-        "Manthey Racing",
-        "AO Racing",
-        "Porsche Penske Motorsport"
-      ],
-      "preview": false
-    },
-    {
-      "id": "por-2027-voorde-liderando",
-      "url": "assets/pws-2027/portimao/voorde-liderando.webp",
-      "title": "Larry ten Voorde na liderança",
-      "gp": 3,
-      "album": "gp-3",
-      "drivers": [
-        "Larry ten Voorde"
-      ],
-      "team": "Manthey Racing",
-      "teams": [
-        "Manthey Racing"
-      ],
-      "preview": false
-    },
-    {
-      "id": "por-2027-disputa-podio",
-      "url": "assets/pws-2027/portimao/disputa-podio.webp",
-      "title": "King, Vettel e Alonso na disputa pelo pódio",
-      "gp": 3,
-      "album": "gp-3",
-      "drivers": [
-        "Harry King",
-        "Sebastian Vettel",
-        "Fernando Alonso"
-      ],
-      "team": "",
-      "teams": [
-        "AO Racing",
-        "Porsche Penske Motorsport"
-      ],
-      "preview": false
-    },
-    {
-      "id": "por-2027-prestes",
-      "url": "assets/pws-2027/portimao/prestes.webp",
-      "title": "Carlos Prestes em Portimão",
-      "gp": 3,
-      "album": "gp-3",
-      "drivers": [
-        "Carlos Prestes"
-      ],
-      "team": "RS1 (Rennsport One)",
-      "teams": [
-        "RS1 (Rennsport One)"
-      ],
-      "preview": false
+      "preview": false,
+      "historical": false
     },
     {
       "id": "por-2027-barrichello",
@@ -4356,54 +5030,8 @@
       "teams": [
         "RS1 (Rennsport One)"
       ],
-      "preview": false
-    },
-    {
-      "id": "por-2027-incidente-largada",
-      "url": "assets/pws-2027/portimao/incidente-largada.webp",
-      "title": "Incidente na primeira volta",
-      "gp": 3,
-      "album": "gp-3",
-      "drivers": [
-        "Carlos Prestes",
-        "Alessandro Ghiretti",
-        "Marvin Klein"
-      ],
-      "team": "",
-      "teams": [
-        "RS1 (Rennsport One)",
-        "Absolute Racing",
-        "Schumacher CLRT"
-      ],
-      "preview": false
-    },
-    {
-      "id": "por-2027-incidente-origine",
-      "url": "assets/pws-2027/portimao/incidente-origine.webp",
-      "title": "Incidente envolvendo um carro da Origine",
-      "gp": 3,
-      "album": "gp-3",
-      "drivers": [],
-      "team": "",
-      "teams": [],
-      "preview": false
-    },
-    {
-      "id": "por-2027-incidente-muller",
-      "url": "assets/pws-2027/portimao/incidente-muller.webp",
-      "title": "Incidente entre Müller e Boccolacci",
-      "gp": 3,
-      "album": "gp-3",
-      "drivers": [
-        "Sven Müller",
-        "Dorian Boccolacci"
-      ],
-      "team": "",
-      "teams": [
-        "Falken Motorsports",
-        "Schumacher CLRT"
-      ],
-      "preview": false
+      "preview": false,
+      "historical": false
     },
     {
       "id": "por-2027-chegada",
@@ -4418,7 +5046,8 @@
       "teams": [
         "Manthey Racing"
       ],
-      "preview": false
+      "preview": false,
+      "historical": true
     },
     {
       "id": "por-2027-podio",
@@ -4437,71 +5066,8 @@
         "AO Racing",
         "Porsche Penske Motorsport"
       ],
-      "preview": false
-    },
-    {
-      "id": "por-2027-entrevista-voorde",
-      "url": "assets/pws-2027/portimao/entrevista-voorde.webp",
-      "title": "Larry ten Voorde na zona mista",
-      "gp": 3,
-      "album": "gp-3",
-      "drivers": [
-        "Larry ten Voorde"
-      ],
-      "team": "Manthey Racing",
-      "teams": [
-        "Manthey Racing"
-      ],
-      "preview": false
-    },
-    {
-      "id": "por-2027-entrevista-prestes",
-      "url": "assets/pws-2027/portimao/entrevista-prestes.webp",
-      "title": "Carlos Prestes na zona mista",
-      "gp": 3,
-      "album": "gp-3",
-      "drivers": [
-        "Carlos Prestes"
-      ],
-      "team": "RS1 (Rennsport One)",
-      "teams": [
-        "RS1 (Rennsport One)"
-      ],
-      "preview": false
-    },
-    {
-      "id": "por-2027-entrevista-muller",
-      "url": "assets/pws-2027/portimao/entrevista-muller.webp",
-      "title": "Sven Müller na zona mista",
-      "gp": 3,
-      "album": "gp-3",
-      "drivers": [
-        "Sven Müller"
-      ],
-      "team": "Falken Motorsports",
-      "teams": [
-        "Falken Motorsports"
-      ],
-      "preview": false
-    },
-    {
-      "id": "por-2027-coletiva",
-      "url": "assets/pws-2027/portimao/coletiva.webp",
-      "title": "Coletiva pós-corrida",
-      "gp": 3,
-      "album": "gp-3",
-      "drivers": [
-        "Larry ten Voorde",
-        "Harry King",
-        "Sebastian Vettel"
-      ],
-      "team": "",
-      "teams": [
-        "Manthey Racing",
-        "AO Racing",
-        "Porsche Penske Motorsport"
-      ],
-      "preview": false
+      "preview": false,
+      "historical": true
     }
   ],
   "calendar": [
