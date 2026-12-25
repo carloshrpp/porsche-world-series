@@ -1,0 +1,62 @@
+.award-hero:not(.pole) .award-brand img {
+  background: transparent;
+  padding: 0;
+  filter: none !important;
+}
+.award-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(240px, 38%);
+  align-items: center;
+  gap: 24px;
+  padding: 24px;
+}
+.award-feature .award-content { padding: 0; }
+.award-winner {
+  border-left: 4px solid #ff7900;
+  border-radius: 4px;
+  padding: 24px;
+  background: #1b1325;
+}
+.pole .award-winner { border-color: #b89a58; background: #10241a; }
+.award-winner h3 { font-size: clamp(1.4rem, 3vw, 2.1rem); margin: .45rem 0; }
+.award-winner p { margin-bottom: 0; }
+.pws-cancel-alert {
+  margin: 18px 0;
+  border: 1px solid #e0817f;
+  border-left: 5px solid #e0817f;
+  border-radius: 5px;
+  padding: 16px 20px;
+  background: #361b20;
+  color: #fff4f4;
+}
+.pws-cancel-alert strong { letter-spacing: .08em; }
+.pws-cancel-alert p { margin: .4rem 0 0; }
+.event-card.event-cancelled { border-color: #e0817f; }
+.event-card.event-cancelled .bottom { color: #ffacaa; }
+.hall-title { margin: 28px 0 22px; padding: 0; background: transparent; position: static; }
+.hall-title h1 { margin: .4rem 0; }
+.hall-deck { font-size: 1.2rem; max-width: 52ch; }
+.hall-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 360px)); gap: 20px; }
+.hall-entry { display: block; background: #101014; border: 1px solid #393940; border-radius: 8px; overflow: hidden; }
+.hall-entry > div:not(.hall-image) { padding: 18px; }
+.hall-entry h2 { margin: .35rem 0; }
+.hall-image {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 16/9;
+  background: #000;
+  color: #ddd;
+  border: 1px solid #2a2a2e;
+  font-size: .85rem;
+  letter-spacing: .22em;
+  font-weight: 700;
+}
+.hall-article .hall-image:not(.hall-image-wide) { margin: 32px auto; max-width: 880px; border-radius: 6px; }
+.hall-image-wide { aspect-ratio: 2.2; border-radius: 6px; }
+.hall-copy { margin: 32px auto; max-width: 69ch; font-size: 1rem; line-height: 1.75; }
+.hall-copy h2 { margin-top: 1.65em; }
+.hall-copy a { text-decoration: underline; text-underline-offset: 3px; }
+.hall-source { opacity: .85; font-size: .9rem; }
+@media (max-width: 680px) {
+  .award-feature { grid-template-columns: 1fr; padding: 16px; }
+}
