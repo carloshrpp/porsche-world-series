@@ -48,26 +48,37 @@
     return '#/2028/pilotos/' + encodeURIComponent(driver.name);
   }
 
+  function resetSeasonStats(root, id, href) {
+    const block = root.querySelector('#' + id);
+    const current = block.querySelector('.driver-stats-grid>div');
+    current.querySelector('h3').textContent = 'Temporada 2028';
+    current.querySelectorAll('.driver-stat-cells>div').forEach(cell => {
+      cell.querySelector('strong').textContent = cell.querySelector('small').textContent === 'Posição no campeonato' ? '—' : '0';
+    });
+    current.querySelector('a').href = href;
+    current.insertAdjacentHTML('beforeend', '<p class="notice">Pré-temporada · Aguardando resultados de 2028.</p>');
+  }
+
   function driverDirectory2028(profileLink) {
     const drivers = seasonDuos().flatMap(([, duo]) => duo);
     const driver = drivers.find(candidate => driverLink2028(candidate) === profileLink);
     if (driver) {
-      const archive = roster.some(candidate => candidate.name === driver.name)
-        ? `<a href="${driverLink(driver)}">Perfil de 2027 ›</a>`
-        : '';
-      return `<section class="section driver-profile"><div class="wrap">
-        <div class="driver-subnav"><a href="#/2028/pilotos">‹ Pilotos de 2028</a>${archive}${yearSelect(2028)}</div>
-        <div class="driver-hero" style="${teamStyle(driver.team)}">
-          <div class="driver-hero-text">
-            <span class="eyebrow">PILOTO · TEMPORADA 2028</span>
-            <h1>${resEsc(driver.name)}</h1>
-            <p>${driverNation(driver)} &nbsp; | &nbsp; <a href="${teamLink2028(driver.team)}">${resEsc(driver.team)}</a> &nbsp; | &nbsp; ${resEsc(driver.no)}</p>
-            ${mark(driver.team)}
-          </div>
-          <div class="driver-hero-number">${resEsc(driver.no)}</div>
-          ${driverPortrait(driver)}
-        </div>
-      </div></section>`;
+      const previous = roster.find(candidate => candidate.name === driver.name);
+      if (!previous && !driverBios[driver.name]) driverBios[driver.name] = {text: `${driver.name} estreia na Porsche World Series em 2028 pela ${driver.team}, com o número ${driver.no}. Biografia da trajetória anterior pendente de confirmação.`};
+      driverProfile(driver);
+      const root = ev.querySelector('.driver-profile');
+      root.querySelector('.driver-subnav>a').href = '#/2028/pilotos';
+      root.querySelector('.driver-subnav').insertAdjacentHTML('beforeend', (previous ? `<a href="${driverLink(previous)}">Perfil de 2027 ›</a>` : '') + yearSelect(2028));
+      root.querySelector('.driver-hero .eyebrow').textContent = 'PILOTO · TEMPORADA 2028';
+      root.querySelector('.driver-hero-text p a').href = teamLink2028(driver.team);
+      resetSeasonStats(root, 'driver-stats', '#/2028/classificacao/pilotos');
+      const history = root.querySelector('#driver-bio h3:last-of-type');
+      if (history?.nextElementSibling) history.nextElementSibling.textContent = previous ? `2027 · ${previous.team}` : `2028 · Estreia na PWS`;
+      if (previous) history?.nextElementSibling?.insertAdjacentHTML('afterend', `<p>2028 · ${resEsc(driver.team)}</p>`);
+      else if (history?.nextElementSibling) history.nextElementSibling.textContent = `2028 · ${driver.team} · Estreia na PWS`;
+      const titles = [...root.querySelectorAll('.driver-career>div')].find(el => el.querySelector('span')?.textContent === 'Títulos mundiais');
+      if (titles && driver.name === 'Fernando Alonso') titles.querySelector('strong').textContent = '1';
+      return root.outerHTML;
     }
 
     return `<section class="section driver-list"><div class="wrap">
@@ -90,10 +101,11 @@
 
   const gpLink2028 = number => '#/2028/gp/' + number;
   const teamLink2028 = team => '#/2028/equipes/' + encodeURIComponent(team);
-  const eventPhoto2028 = number => number === 8 ? 'assets/pws-2028/gps/baku.webp' : events[number - 1]?.[6];
+  const eventPhoto2028 = number => ({4:'spa',5:'hockenheim',7:'monza',8:'baku',9:'daytona',10:'sebring',11:'interlagos',12:'lusail'}[number] ? 'assets/pws-2028/gps/'+({4:'spa',5:'hockenheim',7:'monza',8:'baku',9:'daytona',10:'sebring',11:'interlagos',12:'lusail'}[number])+'.webp' : events[number-1]?.[6]);
   const eventLabel2028 = number => `GP ${resEsc(calendar2028[number-1][0])}`;
 
   function gpPage2028(number) {
+    if(number!==8){home.hidden=true;ev.hidden=false;with28(()=>{gpPage(number);adapt28();}); const sel=ev.querySelector('#sessionSelect');if(sel)sel.onchange=()=>with28(()=>paintGPSession(number)); return;}
     const [name, circuit, weekend, time] = calendar2028[number-1];
     const banner = eventPhoto2028(number);
     showSeason2028('calendario', `<section class="gp-cover">
@@ -118,13 +130,18 @@
     const selected = duos.find(([team]) => teamLink2028(team) === link);
     if (selected) {
       const [team, drivers] = selected;
-      return `<section class="section team-profile"><div class="wrap">
-        <div class="driver-subnav"><a href="#/2028/equipes">‹ Equipes de 2028</a><a href="${teamLink(team)}">Perfil de 2027 ›</a>${yearSelect(2028)}</div>
-        <div class="team-card" style="${teamStyle(team)}">
-          <div class="team-card-head"><h1>${resEsc(team)}</h1>${mark(team)}</div>${teamCar(team)}
-        </div><h2>Pilotos de 2028</h2>
-        <div class="driver-grid">${drivers.map(d => teamDriverCard(d,driverLink2028(d))).join('')}</div>
-      </div></section>`;
+      teamProfile(team);
+      const root = ev.querySelector('.team-profile');
+      root.querySelector('.driver-subnav>a').href = '#/2028/equipes';
+      root.querySelector('.driver-subnav').insertAdjacentHTML('beforeend', `<a href="${teamLink(team)}">Perfil de 2027 ›</a>` + yearSelect(2028));
+      root.querySelector('.team-hero-duo').innerHTML = drivers.map(d => `<a href="${driverLink2028(d)}">${resEsc(d.name)}</a>`).join(' <span>·</span> ');
+      root.querySelector('#team-drivers .team-driver-grid').innerHTML = drivers.map(d => teamDriverCard(d,driverLink2028(d))).join('');
+      resetSeasonStats(root, 'team-stats', '#/2028/classificacao/equipes');
+      const history = root.querySelector('#team-info h3:last-of-type');
+      history?.nextElementSibling?.insertAdjacentHTML('afterend', `<p>2028 · ${drivers.map(d=>resEsc(d.name)).join(' · ')}</p>`);
+      const titles = [...root.querySelectorAll('.driver-career>div')].find(el => el.querySelector('span')?.textContent === 'Títulos mundiais');
+      if (titles && totals('teams')[0]?.name === team) titles.querySelector('strong').textContent = '1';
+      return root.outerHTML;
     }
     return `<section class="section team-list"><div class="wrap">
       <div class="section-head"><h1>Equipes PWS 2028</h1>${yearSelect(2028)}</div>
@@ -136,39 +153,27 @@
     </div></section>`;
   }
 
-  function seasonPage(path) {
-    const section = path.split('/')[0];
-    const sub = path.split('/')[1];
-    let title;
-    let content;
-    if (section === 'calendario') {
-      title = 'Calendário 2028';
-      content = '<p class="notice">12 etapas · Datas propostas · Horários locais</p>' +
-        standingsTable(['Etapa', 'Grande Prêmio', 'Circuito', 'Fim de semana', 'Corrida'], calendar2028.map((r,i) => [pad(i+1), `<a href="${gpLink2028(i+1)}">${eventLabel2028(i+1)} ›</a>`, ...r.slice(1).map(resEsc)]));
-    } else if (section === 'resultados') {
-      title = 'Resultados 2028';
-      content = '<p class="notice">Pré-temporada · Nenhuma corrida disputada.</p>' +
-        standingsTable(['Etapa', 'Grande Prêmio', 'Fim de semana', 'Resultado'], calendar2028.map((r,i) =>
-          [pad(i+1), `<a href="${gpLink2028(i+1)}">${eventLabel2028(i+1)} ›</a>`, resEsc(r[2]), 'Aguardando etapa']));
-    } else if (sub === 'premiacoes') {
-      title = 'Premiações 2028';
-      content = '<p class="notice">Aguardando os primeiros resultados de 2028 para o FedEx Fastest Lap Award e o Rolex Pole Position Award.</p>';
-    } else {
-      const byTeam = sub === 'equipes';
-      const duos = seasonDuos();
-      title = byTeam ? 'Classificação de equipes 2028' : 'Classificação de pilotos 2028';
-      content = '<p class="notice">Pré-temporada · Posições a definir.</p>' + (byTeam
-        ? standingsTable(['Pos.','Equipe','Pts'], duos.map(([team]) => [
-          '—', `<a href="${teamLink2028(team)}">${resEsc(team)} ›</a>`, 0]))
-        : standingsTable(['Pos.','Nº','Piloto','Equipe','Pts'], duos.flatMap(([team,drivers]) =>
-          drivers.map(d => ['—',d.no,`<a href="${driverLink2028(d)}">${resEsc(d.name)} ›</a>`,resEsc(team),0]))));
-    }
-    showSeason2028(section, `<section class="result-top"><div class="wrap"><h1>${title}</h1>
-      <div class="result-nav standing-nav">${yearSelect(2028)}${sections.map(([key,label]) =>
-        `<a href="#/2028/${key}" ${path === key ? 'class="on" aria-current="page"' : ''}>${label}</a>`).join('')}</div>
-      </div></section><section class="section"><div class="wrap">${content}</div></section>`);
+  const dates28=['20/02','12/03','09/04','30/04','21/05','18/06','06/08','27/08','17/09','08/10','29/10','19/11'];
+  const eventRows28=()=>calendar2028.map((r,i)=>[r[0],r[1],i===7?'AZ':events[i][2],dates28[i],r[3]==='A definir'?'14:00':r[3].replace('h',':00'),i===7?'Asia/Baku':events[i][5],eventPhoto2028(i+1)]);
+  function with28(fn){
+    const e=events.slice(), d=roster.slice(), rr=rounds.slice(), results={...officialResults}, cancel=roundCancelled, pics={...portraitAssets};
+    const next=eventRows28(), drivers=seasonDuos().flatMap(([,duo])=>duo);
+    try {events.splice(0,events.length,...next); roster.splice(0,roster.length,...drivers); rounds.splice(0,rounds.length,...next.map(range)); Object.keys(officialResults).forEach(k=>delete officialResults[k]); roundCancelled=()=>false; drivers.forEach(d=>{if(d.portrait)portraitAssets[d.name]=d.portrait}); return fn();}
+    finally {events.splice(0,events.length,...e); roster.splice(0,roster.length,...d); rounds.splice(0,rounds.length,...rr); Object.assign(officialResults,results); roundCancelled=cancel; Object.keys(portraitAssets).forEach(k=>delete portraitAssets[k]); Object.assign(portraitAssets,pics);}
   }
-
+  function adapt28(){
+    ev.querySelectorAll('a[href^="#/"]').forEach(a=>{const h=a.getAttribute('href');if(!h.startsWith('#/2028/')&&!h.includes('hall-da-fama'))a.href=h.replace('#/','#/2028/')});
+    ev.querySelectorAll('.season-select').forEach(el=>{el.innerHTML='<option>2027</option><option selected>2028</option>'});
+    const walker=document.createTreeWalker(ev,NodeFilter.SHOW_TEXT);while(walker.nextNode()){const n=walker.currentNode;n.nodeValue=n.nodeValue.replace(/2027/g,'2028').replace(/TEMPORADA INAUGURAL/gi,'SEGUNDA TEMPORADA').replace(/Temporada inaugural/g,'Segunda temporada').replace('11 corridas disputadas.','Nenhuma corrida disputada.').replace('20/06','18/06').replace('08/08','06/08');}
+    ev.querySelector('a[href*="PWS_004_Calendario_Oficial_2027"]')?.closest('p')?.remove(); const baku=ev.querySelectorAll('.event-card')[7]; if(baku)baku.querySelector('.bottom span').textContent='Domingo · 27/08 · Horário a definir ›';
+    for(const id of ['standingFilter','awardFilter','resultRound','resultSession']){const el=ev.querySelector('#'+id);if(el)el.onchange=()=>{const v=encodeURIComponent(el.value);const path=location.hash.split('/');if(id==='standingFilter')location.hash='/2028/classificacao/'+path[3]+'/'+v;else if(id==='awardFilter')location.hash='/2028/classificacao/premiacoes/'+v;else if(id==='resultRound')location.hash='/2028/resultados'+(v==='0'?'':'/'+v+'/corrida');else location.hash='/2028/resultados/'+path[3]+'/'+v;};}
+  }
+  function seasonPage(path){
+    const parts=location.hash.split('/');
+    home.hidden=true;ev.hidden=false;
+    with28(()=>{if(path==='calendario')calendarPage();else if(path==='resultados')resultsPage(Number(parts[3]||0),parts[4]||'corrida');else if(path==='classificacao/premiacoes')awardsPage(parts[4]||'fastest');else standingPage(path.endsWith('equipes')?'teams':'drivers',decodeURIComponent(parts[4]||'all'));adapt28();});
+    window.scrollTo(0,0);
+  }
   function showSeason2028(section, content) {
     home.hidden = true;
     ev.hidden = false;
@@ -177,6 +182,7 @@
     nav.querySelectorAll('a.active').forEach(link => link.classList.remove('active'));
     nav.querySelector(`a[data-archive="#/${section}"]`)?.classList.add('active');
     ev.innerHTML = content;
+    ev.querySelectorAll('[data-driver-scroll],[data-team-scroll]').forEach(b => b.onclick = () => document.getElementById(b.dataset.driverScroll || b.dataset.teamScroll)?.scrollIntoView({behavior:'smooth'}));
     window.scrollTo(0,0);
   }
 
@@ -212,16 +218,18 @@
     document.getElementById('secondary').innerHTML = [
       ['#/2028/pilotos','Pilotos de 2028'], ['#/2028/equipes','Equipes de 2028'],
       ['#/2028/calendario','Calendário de 2028'], ['#/resultados','Arquivo de 2027'],
-    ].map(([href,label]) => `<a class="card pws-link-card" href="${href}"><h3>${label}</h3></a>`).join('');
+    ].map(([href,label],i) => `<a class="card" href="${href}"><img src="${[portraitAssets['Fernando Alonso'], 'assets/gt3-hero.webp',eventPhoto2028(7),eventPhoto2028(12)][i]}" alt=""><h3>${label}</h3></a>`).join('');
     document.getElementById('latest').innerHTML = '<h3>GP de abertura</h3><a href="#/2028/gp/1">Bahrein · 18–20 de fevereiro ›</a><a href="#/resultados/12/corrida">Último resultado de 2027 · Lusail ›</a>';
-    document.getElementById('classificacao').hidden = true;
+    document.getElementById('classificacao').hidden = false; with28(()=>render()); document.querySelectorAll('#classificacao a[href^="#/"]').forEach(a=>{if(!a.hash.startsWith('#/2028/'))a.href=a.hash.replace('#/','#/2028/')});
     document.querySelector('#calendario h2').textContent = 'Calendário 2028';
     document.getElementById('rounds').innerHTML = calendar2028.slice(0,3).map(([name,circuit,weekend],i) =>
       `<a class="round" href="${gpLink2028(i+1)}"><div><span class="eyebrow">ETAPA ${pad(i+1)} · ${resEsc(weekend)}</span>
-      <h3>${resEsc(name)}</h3><span>${resEsc(circuit)} ›</span></div></a>`).join('');
+      <h3>${flag(events[i][2])} ${resEsc(name)}</h3><span>${resEsc(circuit)} ›</span></div></a>`).join('');
     window.scrollTo(0,0);
   }
 
+  const scheduleBase=renderSchedule; renderSchedule=function(){return location.hash.startsWith('#/2028/gp/') && events[0][3]!=='20/02' ? with28(()=>scheduleBase()) : scheduleBase();};
+  calendarFlagShapes.AZ='<path fill="#00b5e2" d="M0 0h30v7H0z"/><path fill="#ef3340" d="M0 7h30v6H0z"/><path fill="#509e2f" d="M0 13h30v7H0z"/><circle cx="14" cy="10" r="2.6" fill="white"/><circle cx="15" cy="9.6" r="2.2" fill="#ef3340"/>';
   const renderArchive = route;
   route = function () {
     const hash = location.hash;
@@ -263,6 +271,12 @@
     const gp = location.hash.match(/^#\/(?:2028\/)?gp\/(\d+)$/);
     const otherSeason = select.value === '2028';
     const path = gp ? 'calendario' : sectionPath(location.hash);
+    const profile = location.hash.match(/^#\/(?:2028\/)?(pilotos|equipes)\/(.+)$/);
+    if (profile && profile[2] !== 'hall-da-fama') {
+      const name = decodeURIComponent(profile[2]);
+      const exists = profile[1] === 'equipes' || (otherSeason ? seasonDuos().flatMap(([,d])=>d) : roster).some(d=>d.name===name);
+      if (exists) { location.hash = (otherSeason ? '/2028/' : '/') + profile[1] + '/' + profile[2]; return; }
+    }
     location.hash = (otherSeason ? '/2028/' : '/') + path;
   });
 })();

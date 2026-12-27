@@ -66,7 +66,7 @@ function show(title,content,tag='PWS · Prévia'){document.querySelector('#modal
 const ev=document.querySelector('#eventView'), home=document.querySelector('#inicio');
 
 const pad=n=>String(n).padStart(2,'0'), months=['JAN','FEV','MAR','ABR','MAI','JUN','JUL','AGO','SET','OUT','NOV','DEZ'];
-const dateOf=(r,offset=0)=>{let [d,m]=r[3].split('/').map(Number);return new Date(Date.UTC(2027,m-1,d+offset))};
+const dateOf=(r,offset=0)=>{let [d,m]=r[3].split('/').map(Number);return new Date(Date.UTC(location.hash.startsWith("#/2028/")?2028:2027,m-1,d+offset))};
 const range=r=>{let a=dateOf(r,-2),b=dateOf(r);return `${pad(a.getUTCDate())}${a.getUTCMonth()!==b.getUTCMonth()?' '+months[a.getUTCMonth()]:''} – ${pad(b.getUTCDate())} ${months[b.getUTCMonth()]}`};
 const photo=(r)=>r?.[6]?`<img src="${resEsc(r[6])}" alt="${resEsc(r[1])}" decoding="async">`:'';
 function eventCard(r,i){if(roundCancelled(i+1))return `<article class="event-card event-cancelled"><div><span class="eyebrow">ETAPA ${pad(i+1)} · ${range(r)}</span><h3>${flag(r[2])} ${resEsc(r[0])}</h3><small>${resEsc(r[1])}</small></div><div class="bottom"><strong>Cancelado por chuva extrema</strong></div></article>`;return `<a class="event-card ${roundCancelled(i+1)?'event-cancelled':i===nextRound()-1?'next':''}" href="#/gp/${i+1}"><div><span class="date">${i===nextRound()-1?'PRÓXIMA ETAPA ›':range(r)}</span><span class="eyebrow">ETAPA ${pad(i+1)}</span><h3>${flag(r[2])} ${r[0]}</h3><small>${r[1]}</small></div><div class="bottom"><strong>${range(r)}</strong><span>${roundCancelled(i+1)?'CANCELADO · Chuva extrema ›':`Domingo · ${r[3]} às ${r[4]} ›`}</span></div></a>`}
@@ -828,4 +828,4 @@ for(const [n,p] of Object.entries({"Fernando Alonso": "assets/pws-2027/biografia
 
 
 
-<link rel="stylesheet" href="assets/pws-2027/refino.css?v=81"><link rel="stylesheet" href="assets/pws-2027/season-views.css?v=28"><script src="assets/pws-2027/refino.js?v=81"></script><script src="assets/pws-2027/final-2027.js?v=2"></script><script src="assets/pws-2027/hall-alonso.js?v=28"></script><script src="assets/pws-2027/season-views.js?v=2"></script><script src="assets/pws-2027/update-083.js?v=28"></script></body></html>
+<link rel="stylesheet" href="assets/pws-2027/refino.css?v=81"><link rel="stylesheet" href="assets/pws-2027/season-views.css?v=29"><script src="assets/pws-2027/refino.js?v=81"></script><script src="assets/pws-2027/final-2027.js?v=2"></script><script src="assets/pws-2027/hall-alonso.js?v=28"></script><script src="assets/pws-2027/season-views.js?v=30"></script><script src="assets/pws-2027/update-083.js?v=28"></script></body></html>
